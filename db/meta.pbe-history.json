@@ -1,7 +1,7 @@
 {
 "formatVersion": 1,
 "hashSource": {"fetchedAt":"2026-10-05T10:07:55Z","bintypes":{"url":"https://raw.communitydragon.org/data/hashes/lol/hashes.bintypes.txt","entries":3825},"binfields":{"url":"https://raw.communitydragon.org/data/hashes/lol/hashes.binfields.txt","entries":10096}},
-"latest": 8420984,
+"latest": 8427975,
 "versions": [
 {"patch":"16.21","build":8255794},
 {"patch":"16.21","build":8260843},
@@ -31,7 +31,8 @@
 {"patch":"16.24","build":8407700},
 {"patch":"16.24","build":8412701},
 {"patch":"16.24","build":8416789},
-{"patch":"16.24","build":8420984}
+{"patch":"16.24","build":8420984},
+{"patch":"16.24","build":8427975}
 ],
 "externalTypeNames": {
 },
@@ -2412,6 +2413,8 @@
  "0xba72875f": {"name":"states","revisions":[{"from":8255794,"type":["Map","Hash","Embed","0x48ebb2cf"],"default":{}}]},
  "0xdb62c463": {"name":"DefaultState","revisions":[{"from":8255794,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]}
 }},
+"0x156b6374": {"revisions": [{"from":8427975,"bases":["0x9cab53b2"],"interface":false,"value":false}], "properties": {
+}},
 "0x15793a8c": {"name": "LoadingScreenClash", "revisions": [{"from":8255794,"bases":[],"interface":false,"value":false}], "properties": {
  "0xae6149e": {"name":"ChaosTeam","revisions":[{"from":8255794,"type":["Embed","0x0","0x0","0x4f3e1bdd"],"default":{"TeamtagText":"0x0","TeamLogoIcon":"0x0","TeamNameText":"0x0"}}]},
  "0x6d0bc246": {"name":"OrderTeam","revisions":[{"from":8255794,"type":["Embed","0x0","0x0","0x4f3e1bdd"],"default":{"TeamtagText":"0x0","TeamLogoIcon":"0x0","TeamNameText":"0x0"}}]}
@@ -3113,6 +3116,8 @@
  "0x3fbad3b9": {"revisions":[{"from":8255794,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
  "0xbdc90544": {"name":"NavGridConfig","revisions":[{"from":8255794,"type":["Link","0x0","0x0","0xbdc90544"],"default":"0x0"}]},
  "0xf7197db9": {"name":"NavGridPath","revisions":[{"from":8255794,"type":["String","0x0","0x0","0x0"],"default":""}]}
+}},
+"0x1c82a42d": {"revisions": [{"from":8427975,"bases":["0xa1d4a337"],"interface":false,"value":false}], "properties": {
 }},
 "0x1c8f9f13": {"name": "SyncCircleMovement", "revisions": [{"from":8255794,"bases":["0x6b2cfb7d"],"interface":false,"value":false}], "properties": {
  "0x16d0a895": {"name":"mRotateAroundCasterFacingDirection","revisions":[{"from":8255794,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
@@ -8318,6 +8323,7 @@
  "0xaf6bcb6d": {"name":"groups","revisions":[{"from":8255794,"type":["List","0x0","String","0x0"],"default":[]}]}
 }},
 "0x48d8c18d": {"revisions": [{"from":8416789,"bases":["0xe24c8317"],"interface":false,"value":false}], "properties": {
+ "0x1ad40789": {"revisions":[{"from":8427975,"type":["String","0x0","0x0","0x0"],"default":"play_vo_Announcer_Chili_SummonersRift_"}]},
  "0x1d369c29": {"name":"objectPath","revisions":[{"from":8416789,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]},
  "0x6e654622": {"name":"AnnouncerQueueConfigs","revisions":[{"from":8416789,"type":["Embed","0x0","0x0","0x33d1cb2e"],"default":{"queues":[]}}]},
  "0x9963c03a": {"name":"AnnouncerVoEvents","revisions":[{"from":8416789,"type":["Embed","0x0","0x0","0x9963c03a"],"default":{"RiftHeraldSteal":"0x0","BaronKill":"0x0","VoidGatorSteal":"0x0","DragonKill":"0x0","Aced":"0x0","ChampionExecuted":"0x0","BaronSteal":"0x0","TowerKill":"0x0","0x539594a5":"0x0","MultiKill":"0x0","0x64474c80":"0x0","BountyStarting":"0x0","0x6a4fa98c":"0x0","MinionsSpawn":"0x0","GrubsStolen":"0x0","ElderSpawn":"0x0","PentaKill":"0x0","ChampionKill":"0x0","VoidGatorKill":"0x0","ElderDragonSteal":"0x0","GameEnd":"0x0","InhibitorKill":"0x0","ElderDragonSolo":"0x0","0x82b0866c":"0x0","RiftHeraldKill":"0x0","PlayerReconnect":"0x0","BaronSolo":"0x0","InhibitorRespawnSoon":"0x0","BaronSpawn":"0x0","GrubsKill":"0x0","Respawn":"0x0","DragonSteal":"0x0","ElderDragonKill":"0x0","GrubsSolo":"0x0","GameStart":"0x0","DragonSolo":"0x0","0xba9bae76":[],"KillingSpree":"0x0","0xc0a99193":"0x0","PlayerDisconnect":"0x0","0xd0cc4924":"0x0","BountyEnded":"0x0","0xd843863f":"0x0","RiftHeraldSpawn":"0x0","FirstBlood":"0x0","InhibitorRespawn":"0x0","ChampionShutdown":"0x0","RiftHeraldSolo":"0x0"}}]}
@@ -8759,6 +8765,8 @@
 "0x4cb037a7": {"name": "RespawnPointDataList", "revisions": [{"from":8255794,"bases":[],"interface":false,"value":true}], "properties": {
  "0x64b502d1": {"revisions":[{"from":8255794,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
  "0x98155aac": {"name":"RespawnPoints","revisions":[{"from":8255794,"type":["List","0x0","Embed","0xc9fe2fdf"],"default":[]}]}
+}},
+"0x4cbef402": {"revisions": [{"from":8427975,"bases":["0xa1d4a337"],"interface":false,"value":false}], "properties": {
 }},
 "0x4ccbdd5b": {"name": "FacingAndMovementAngleParametricUpdater", "revisions": [{"from":8255794,"bases":["0xec2d115"],"interface":false,"value":false}], "properties": {
 }},
@@ -12340,6 +12348,10 @@
 "0x73b4a2eb": {"revisions": [{"from":8255794,"bases":[],"interface":false,"value":false}], "properties": {
  "0x3a79338f": {"name":"items","revisions":[{"from":8255794,"type":["List2","0x0","Embed","0x3b8d8b3f"],"default":[]}]}
 }},
+"0x73bfb500": {"revisions": [{"from":8427975,"bases":[],"interface":false,"value":false}], "properties": {
+ "0x48d8c18d": {"revisions":[{"from":8427975,"type":["Link","0x0","0x0","0x48d8c18d"],"default":"0x0"}]},
+ "0xa7b33361": {"name":"MusicProfile","revisions":[{"from":8427975,"type":["Link","0x0","0x0","0xa7b33361"],"default":"0x0"}]}
+}},
 "0x73c4f0b3": {"name": "VfxPhysicsDragModifier", "revisions": [{"from":8255794,"bases":["0x9a4cdc60"],"interface":false,"value":false}], "properties": {
  "0x3e590ae1": {"name":"InitialDrag","revisions":[{"from":8255794,"type":["Embed","0x0","0x0","0x67104c43"],"default":{"Vector3":{}}}]},
  "0x44780383": {"name":"IsUniform","revisions":[{"from":8255794,"type":["Flag","0x0","0x0","0x0"],"default":false}]},
@@ -13385,6 +13397,7 @@
  "0x1d369c29": {"name":"objectPath","revisions":[{"from":8255794,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]},
  "0x6e654622": {"name":"AnnouncerQueueConfigs","revisions":[{"from":8255794,"to":8412701,"type":["Embed","0x0","0x0","0x33d1cb2e"],"default":{"queues":[]}}]},
  "0x766af9fc": {"revisions":[{"from":8255794,"type":["Map","U32","Embed","0xbaa223f0"],"default":{}}]},
+ "0x8bac6453": {"revisions":[{"from":8427975,"type":["Map","Hash","Embed","0x73bfb500"],"default":{}}]},
  "0x9963c03a": {"name":"AnnouncerVoEvents","revisions":[{"from":8255794,"to":8264391,"type":["Embed","0x0","0x0","0x9963c03a"],"default":{"RiftHeraldSteal":"0x0","BaronKill":"0x0","VoidGatorSteal":"0x0","DragonKill":"0x0","Aced":"0x0","ChampionExecuted":"0x0","BaronSteal":"0x0","TowerKill":"0x0","MultiKill":"0x0","BountyStarting":"0x0","0x6a4fa98c":"0x0","MinionsSpawn":"0x0","GrubsStolen":"0x0","ElderSpawn":"0x0","PentaKill":"0x0","ChampionKill":"0x0","VoidGatorKill":"0x0","ElderDragonSteal":"0x0","GameEnd":"0x0","InhibitorKill":"0x0","ElderDragonSolo":"0x0","RiftHeraldKill":"0x0","PlayerReconnect":"0x0","BaronSolo":"0x0","InhibitorRespawnSoon":"0x0","BaronSpawn":"0x0","GrubsKill":"0x0","Respawn":"0x0","DragonSteal":"0x0","ElderDragonKill":"0x0","GrubsSolo":"0x0","GameStart":"0x0","DragonSolo":"0x0","0xba9bae76":[],"KillingSpree":"0x0","PlayerDisconnect":"0x0","0xd0cc4924":"0x0","BountyEnded":"0x0","RiftHeraldSpawn":"0x0","FirstBlood":"0x0","InhibitorRespawn":"0x0","ChampionShutdown":"0x0","RiftHeraldSolo":"0x0"}},{"from":8268295,"to":8407700,"type":["Embed","0x0","0x0","0x9963c03a"],"default":{"RiftHeraldSteal":"0x0","BaronKill":"0x0","VoidGatorSteal":"0x0","DragonKill":"0x0","Aced":"0x0","ChampionExecuted":"0x0","BaronSteal":"0x0","TowerKill":"0x0","MultiKill":"0x0","BountyStarting":"0x0","0x6a4fa98c":"0x0","MinionsSpawn":"0x0","GrubsStolen":"0x0","ElderSpawn":"0x0","PentaKill":"0x0","ChampionKill":"0x0","VoidGatorKill":"0x0","ElderDragonSteal":"0x0","GameEnd":"0x0","InhibitorKill":"0x0","ElderDragonSolo":"0x0","RiftHeraldKill":"0x0","PlayerReconnect":"0x0","BaronSolo":"0x0","InhibitorRespawnSoon":"0x0","BaronSpawn":"0x0","GrubsKill":"0x0","Respawn":"0x0","DragonSteal":"0x0","ElderDragonKill":"0x0","GrubsSolo":"0x0","GameStart":"0x0","DragonSolo":"0x0","0xba9bae76":[],"KillingSpree":"0x0","0xc0a99193":"0x0","PlayerDisconnect":"0x0","0xd0cc4924":"0x0","BountyEnded":"0x0","RiftHeraldSpawn":"0x0","FirstBlood":"0x0","InhibitorRespawn":"0x0","ChampionShutdown":"0x0","RiftHeraldSolo":"0x0"}},{"from":8412701,"to":8412701,"type":["Embed","0x0","0x0","0x9963c03a"],"default":{"RiftHeraldSteal":"0x0","BaronKill":"0x0","VoidGatorSteal":"0x0","DragonKill":"0x0","Aced":"0x0","ChampionExecuted":"0x0","BaronSteal":"0x0","TowerKill":"0x0","0x539594a5":"0x0","MultiKill":"0x0","0x64474c80":"0x0","BountyStarting":"0x0","0x6a4fa98c":"0x0","MinionsSpawn":"0x0","GrubsStolen":"0x0","ElderSpawn":"0x0","PentaKill":"0x0","ChampionKill":"0x0","VoidGatorKill":"0x0","ElderDragonSteal":"0x0","GameEnd":"0x0","InhibitorKill":"0x0","ElderDragonSolo":"0x0","0x82b0866c":"0x0","RiftHeraldKill":"0x0","PlayerReconnect":"0x0","BaronSolo":"0x0","InhibitorRespawnSoon":"0x0","BaronSpawn":"0x0","GrubsKill":"0x0","Respawn":"0x0","DragonSteal":"0x0","ElderDragonKill":"0x0","GrubsSolo":"0x0","GameStart":"0x0","DragonSolo":"0x0","0xba9bae76":[],"KillingSpree":"0x0","0xc0a99193":"0x0","PlayerDisconnect":"0x0","0xd0cc4924":"0x0","BountyEnded":"0x0","0xd843863f":"0x0","RiftHeraldSpawn":"0x0","FirstBlood":"0x0","InhibitorRespawn":"0x0","ChampionShutdown":"0x0","RiftHeraldSolo":"0x0"}}]},
  "0xb2246553": {"name":"GlobalContextualActionData","revisions":[{"from":8255794,"type":["List2","0x0","Hash","0x0"],"default":[]}]}
 }},
@@ -16803,6 +16816,11 @@
 "0x9c988cfa": {"name": "SeqActionSfxGlobal", "revisions": [{"from":8255794,"bases":["0xeb31be9b"],"interface":false,"value":false}], "properties": {
  "0x2a078c9c": {"name":"EventName","revisions":[{"from":8255794,"type":["String","0x0","0x0","0x0"],"default":""}]}
 }},
+"0x9cab53b2": {"revisions": [{"from":8427975,"bases":[],"interface":true,"value":false}], "properties": {
+ "0x2c9b7f0c": {"name":"Guid","revisions":[{"from":8427975,"type":["String","0x0","0x0","0x0"]}]},
+ "0x425ed3ca": {"name":"value","revisions":[{"from":8427975,"type":["String","0x0","0x0","0x0"]}]},
+ "0x918a60c0": {"revisions":[{"from":8427975,"type":["String","0x0","0x0","0x0"]}]}
+}},
 "0x9cce6baf": {"revisions": [{"from":8255794,"bases":[],"interface":true,"value":false}], "properties": {
 }},
 "0x9cd4ec31": {"name": "TftTunables", "revisions": [{"from":8255794,"bases":[],"interface":false,"value":false}], "properties": {
@@ -17365,6 +17383,15 @@
 "0xa1c2c89f": {"name": "DoubleSidedTipStyle", "revisions": [{"from":8255794,"bases":["0xc7d8a802"],"interface":false,"value":false}], "properties": {
  "0x4255c7d1": {"name":"ReverseDirectionalTipElements","revisions":[{"from":8255794,"type":["List2","0x0","Link","0x62fa6cad"],"default":[]}]},
  "0x82ad3a6e": {"name":"Sliver","revisions":[{"from":8255794,"type":["Link","0x0","0x0","0x62fa6cad"],"default":"0x0"}]}
+}},
+"0xa1d4a337": {"revisions": [{"from":8427975,"bases":[],"interface":true,"value":false}], "properties": {
+ "0xacde5e2": {"revisions":[{"from":8427975,"type":["String","0x0","0x0","0x0"]}]},
+ "0x2c51b39c": {"revisions":[{"from":8427975,"type":["Color","0x0","0x0","0x0"]}]},
+ "0x2c9b7f0c": {"name":"Guid","revisions":[{"from":8427975,"type":["String","0x0","0x0","0x0"]}]},
+ "0x546ccf74": {"revisions":[{"from":8427975,"type":["Color","0x0","0x0","0x0"]}]},
+ "0x8f31623d": {"revisions":[{"from":8427975,"type":["File","0x0","0x0","0x0"]}]},
+ "0x90a034e1": {"revisions":[{"from":8427975,"type":["U32","0x0","0x0","0x0"]}]},
+ "0xff8ee351": {"revisions":[{"from":8427975,"type":["String","0x0","0x0","0x0"]}]}
 }},
 "0xa1e28449": {"revisions": [{"from":8255794,"bases":["0x8685eb51"],"interface":false,"value":false}], "properties": {
  "0xf9bce4c2": {"revisions":[{"from":8255794,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]}
@@ -20025,6 +20052,8 @@
 }},
 "0xbaa223f0": {"name": "AudioGlobalEventTargetCharacterRecords", "revisions": [{"from":8255794,"bases":[],"interface":false,"value":false}], "properties": {
  "0xef85fb92": {"name":"CharacterRecords","revisions":[{"from":8255794,"type":["List2","0x0","Hash","0x0"],"default":[]}]}
+}},
+"0xbab6fe0f": {"revisions": [{"from":8427975,"bases":["0xa1d4a337"],"interface":false,"value":false}], "properties": {
 }},
 "0xbad95a7a": {"name": "RScript", "revisions": [{"from":8255794,"bases":[],"interface":true,"value":false}], "properties": {
  "0x4c19c9cb": {"revisions":[{"from":8255794,"type":["I32","0x0","0x0","0x0"]}]},
@@ -24737,6 +24766,8 @@
  "0x86df0364": {"name":"MaxSpeed","revisions":[{"from":8255794,"type":["F32","0x0","0x0","0x0"],"default":0.0}]},
  "0xfbe2eb62": {"name":"MinSpeed","revisions":[{"from":8255794,"type":["F32","0x0","0x0","0x0"],"default":0.0}]}
 }},
+"0xe6a0fc71": {"revisions": [{"from":8427975,"bases":["0x9cab53b2"],"interface":false,"value":false}], "properties": {
+}},
 "0xe6bb215e": {"name": "ShopEntity", "revisions": [{"from":8255794,"bases":["0x9d021f61"],"interface":true,"value":false}], "properties": {
 }},
 "0xe6caaf8c": {"name": "AttackEvents", "revisions": [{"from":8255794,"bases":["0x53bfa1d1"],"interface":false,"value":false}], "properties": {
@@ -25067,6 +25098,8 @@
 "0xe945834a": {"name": "ByItemModifierCalculationPart", "revisions": [{"from":8255794,"bases":["0xb60012ce"],"interface":false,"value":false}], "properties": {
  "0x7db9ab0b": {"name":"ItemModifier","revisions":[{"from":8255794,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]},
  "0xcac1b6d2": {"name":"Coefficient","revisions":[{"from":8255794,"type":["F32","0x0","0x0","0x0"],"default":0.0}]}
+}},
+"0xe982827c": {"revisions": [{"from":8427975,"bases":["0xa1d4a337"],"interface":false,"value":false}], "properties": {
 }},
 "0xe985e7c6": {"name": "ClipBaseData", "revisions": [{"from":8255794,"bases":[],"interface":true,"value":false}], "properties": {
  "0x89d34040": {"name":"mAnimationInterruptionGroupNames","revisions":[{"from":8255794,"type":["List","0x0","Hash","0x0"]}]},
@@ -26057,7 +26090,7 @@
  "0x69de8fca": {"revisions":[{"from":8255794,"type":["Bool","0x0","0x0","0x0"],"default":false}]}
 }},
 "0xf2b58198": {"name": "FeatureAudioDataProperties", "revisions": [{"from":8255794,"bases":[],"interface":false,"value":false}], "properties": {
- "0x1ad40789": {"revisions":[{"from":8255794,"type":["String","0x0","0x0","0x0"],"default":"play_vo_Announcer_Chili_SummonersRift_"}]},
+ "0x1ad40789": {"revisions":[{"from":8255794,"to":8420984,"type":["String","0x0","0x0","0x0"],"default":"play_vo_Announcer_Chili_SummonersRift_"}]},
  "0x1d369c29": {"name":"objectPath","revisions":[{"from":8301522,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]},
  "0x9f9c4fd4": {"name":"music","revisions":[{"from":8255794,"type":["Embed","0x0","0x0","0x6630947b"],"default":{"defeatBannerSound":"","ambientEvent":"","defeatMusicID":"","legacyThemeMusicTransitionID":"","victoryBannerSound":"","themeMusicTransitionID":"","reverbPreset":"","victoryMusicID":"","GameQuitEvent":"","legacyThemeMusicID":"","themeMusicID":"","GameStartEvent":""}}]},
  "0xe4ba733d": {"name":"feature","revisions":[{"from":8255794,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]},

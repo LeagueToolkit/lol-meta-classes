@@ -1,7 +1,7 @@
 {
 "formatVersion": 1,
 "hashSource": {"fetchedAt":"2026-10-05T10:07:55Z","bintypes":{"url":"https://raw.communitydragon.org/data/hashes/lol/hashes.bintypes.txt","entries":3825},"binfields":{"url":"https://raw.communitydragon.org/data/hashes/lol/hashes.binfields.txt","entries":10096}},
-"latest": 8435017,
+"latest": 8440205,
 "versions": [
 {"patch":"16.21","build":8255794},
 {"patch":"16.21","build":8260843},
@@ -33,7 +33,8 @@
 {"patch":"16.24","build":8416789},
 {"patch":"16.24","build":8420984},
 {"patch":"16.24","build":8427975},
-{"patch":"16.24","build":8435017}
+{"patch":"16.24","build":8435017},
+{"patch":"16.24","build":8440205}
 ],
 "externalTypeNames": {
 },
@@ -2421,9 +2422,10 @@
  "0x6d0bc246": {"name":"OrderTeam","revisions":[{"from":8255794,"type":["Embed","0x0","0x0","0x4f3e1bdd"],"default":{"TeamtagText":"0x0","TeamLogoIcon":"0x0","TeamNameText":"0x0"}}]}
 }},
 "0x15898c52": {"revisions": [{"from":8255794,"bases":["0x62a09c62"],"interface":false,"value":false}], "properties": {
- "0x5cfe86e8": {"revisions":[{"from":8255794,"type":["F32","0x0","0x0","0x0"],"default":0.5}]},
- "0x8204ce90": {"revisions":[{"from":8255794,"type":["F32","0x0","0x0","0x0"],"default":2.0}]},
- "0xc13228c4": {"revisions":[{"from":8255794,"type":["F32","0x0","0x0","0x0"],"default":25.0}]}
+ "0x5cfe86e8": {"revisions":[{"from":8255794,"to":8435017,"type":["F32","0x0","0x0","0x0"],"default":0.5}]},
+ "0x8204ce90": {"revisions":[{"from":8255794,"to":8435017,"type":["F32","0x0","0x0","0x0"],"default":2.0}]},
+ "0xc13228c4": {"revisions":[{"from":8255794,"to":8435017,"type":["F32","0x0","0x0","0x0"],"default":25.0}]},
+ "0xee177ff8": {"revisions":[{"from":8440205,"type":["Link","0x0","0x0","0xee177ff8"],"default":"0x0"}]}
 }},
 "0x159bf4ba": {"revisions": [{"from":8255794,"bases":["0x7319918a"],"interface":false,"value":false}], "properties": {
  "0x425ed3ca": {"name":"value","revisions":[{"from":8255794,"type":["List2","0x0","Hash","0x0"],"default":[]}]}
@@ -2711,6 +2713,12 @@
 }},
 "0x17c543dc": {"name": "TextureOverride", "revisions": [{"from":8255794,"bases":[],"interface":false,"value":false}], "properties": {
  "0xf0a363e3": {"name":"texturePath","revisions":[{"from":8255794,"type":["File","0x0","0x0","0x0"],"default":"0x0"}]}
+}},
+"0x17d38885": {"revisions": [{"from":8440205,"bases":["0x965b45aa"],"interface":false,"value":false}], "properties": {
+ "0xacde5e2": {"revisions":[{"from":8440205,"type":["String","0x0","0x0","0x0"],"default":""}]},
+ "0x2c51b39c": {"revisions":[{"from":8440205,"type":["Color","0x0","0x0","0x0"],"default":[0,0,0,255]}]},
+ "0x546ccf74": {"revisions":[{"from":8440205,"type":["Color","0x0","0x0","0x0"],"default":[0,0,0,255]}]},
+ "0x8f31623d": {"revisions":[{"from":8440205,"type":["File","0x0","0x0","0x0"],"default":"0x0"}]}
 }},
 "0x17d73579": {"revisions": [{"from":8255794,"bases":["0x95e0c840"],"interface":false,"value":false}], "properties": {
  "0x69e777c": {"revisions":[{"from":8255794,"type":["U8","0x0","0x0","0x0"],"default":0}]},
@@ -3118,7 +3126,7 @@
  "0xbdc90544": {"name":"NavGridConfig","revisions":[{"from":8255794,"type":["Link","0x0","0x0","0xbdc90544"],"default":"0x0"}]},
  "0xf7197db9": {"name":"NavGridPath","revisions":[{"from":8255794,"type":["String","0x0","0x0","0x0"],"default":""}]}
 }},
-"0x1c82a42d": {"revisions": [{"from":8427975,"bases":["0xa1d4a337"],"interface":false,"value":false}], "properties": {
+"0x1c82a42d": {"revisions": [{"from":8427975,"to":8435017,"bases":["0xa1d4a337"],"interface":false,"value":false}], "properties": {
 }},
 "0x1c8f9f13": {"name": "SyncCircleMovement", "revisions": [{"from":8255794,"bases":["0x6b2cfb7d"],"interface":false,"value":false}], "properties": {
  "0x16d0a895": {"name":"mRotateAroundCasterFacingDirection","revisions":[{"from":8255794,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
@@ -4261,6 +4269,7 @@
  "0xec3d693a": {"name":"characterToolData","revisions":[{"from":8255794,"to":8340287,"type":["Embed","0x0","0x0","0xec3d693a"],"default":{"championId":0,"searchTagsSecondary":"","searchTags":""}},{"from":8350685,"type":["Embed","0x0","0x0","0xec3d693a"],"default":{"championId":0,"searchTagsSecondary":"","0xd1df3c3f":"","0xf693457b":"","searchTags":""}}]},
  "0xec6dac89": {"name":"useRiotRelationships","revisions":[{"from":8255794,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
  "0xecc8a7d2": {"name":"hoverIndicatorTextureName","revisions":[{"from":8255794,"type":["File","0x0","0x0","0x0"],"default":"0x0"}]},
+ "0xee9f87d9": {"revisions":[{"from":8440205,"type":["List2","0x0","Embed","0xd39db8c4"],"default":[]}]},
  "0xf317b15b": {"name":"passive1IconName","revisions":[{"from":8255794,"type":["File","0x0","0x0","0x0"],"default":"0x0"}]},
  "0xf353d236": {"name":"recordAsWard","revisions":[{"from":8255794,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
  "0xf365a945": {"name":"enemyChampSpecificHealthSuffix","revisions":[{"from":8255794,"type":["String","0x0","0x0","0x0"],"default":""}]},
@@ -6273,6 +6282,13 @@
 "0x34639b56": {"name": "SetFloatConceptBlock", "revisions": [{"from":8255794,"bases":["0xca17e84f"],"interface":false,"value":false}], "properties": {
  "0xa3383d13": {"name":"Concept","revisions":[{"from":8255794,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]},
  "0xdf76b69e": {"name":"NewValue","revisions":[{"from":8255794,"type":["Pointer","0x0","0x0","0xa6d3b432"],"default":null}]}
+}},
+"0x34728c86": {"revisions": [{"from":8440205,"bases":["0xed511190"],"interface":false,"value":false}], "properties": {
+ "0x2063cb13": {"name":"Scene","revisions":[{"from":8440205,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]},
+ "0x558aca8f": {"name":"eyeCandy","revisions":[{"from":8440205,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
+ "0x63060019": {"name":"Loadable","revisions":[{"from":8440205,"type":["Link","0x0","0x0","0xe0d5fc7e"],"default":"0x0"}]},
+ "0x7b34fa25": {"name":"SkinID","revisions":[{"from":8440205,"type":["U32","0x0","0x0","0x0"],"default":0}]},
+ "0x9e95955d": {"revisions":[{"from":8440205,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]}
 }},
 "0x347c2fe3": {"name": "ContextualConditionSpellSlot", "revisions": [{"from":8255794,"bases":["0x225bf976"],"interface":false,"value":false}], "properties": {
  "0x45804f6": {"name":"mSpellSlot","revisions":[{"from":8255794,"type":["U32","0x0","0x0","0x0"],"default":0}]}
@@ -8761,6 +8777,8 @@
  "0x791a662d": {"name":"StreakHitTarget","revisions":[{"from":8255794,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]},
  "0xc5a50e34": {"name":"StreakText","revisions":[{"from":8255794,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]}
 }},
+"0x4c834c46": {"revisions": [{"from":8440205,"bases":["0xb5754dad"],"interface":false,"value":false}], "properties": {
+}},
 "0x4c895a1d": {"name": "IScriptEvent", "revisions": [{"from":8255794,"bases":[],"interface":true,"value":false}], "properties": {
 }},
 "0x4c9ed39e": {"name": "AreaTriggerPolygonData", "revisions": [{"from":8255794,"bases":["0x741fa51d"],"interface":false,"value":false}], "properties": {
@@ -8773,6 +8791,10 @@
  "0x98155aac": {"name":"RespawnPoints","revisions":[{"from":8255794,"type":["List","0x0","Embed","0xc9fe2fdf"],"default":[]}]}
 }},
 "0x4cbef402": {"revisions": [{"from":8427975,"bases":["0xa1d4a337"],"interface":false,"value":false}], "properties": {
+ "0xacde5e2": {"revisions":[{"from":8440205,"type":["String","0x0","0x0","0x0"],"default":""}]},
+ "0x2c51b39c": {"revisions":[{"from":8440205,"type":["Color","0x0","0x0","0x0"],"default":[0,0,0,255]}]},
+ "0x546ccf74": {"revisions":[{"from":8440205,"type":["Color","0x0","0x0","0x0"],"default":[0,0,0,255]}]},
+ "0x8f31623d": {"revisions":[{"from":8440205,"type":["File","0x0","0x0","0x0"],"default":"0x0"}]}
 }},
 "0x4ccbdd5b": {"name": "FacingAndMovementAngleParametricUpdater", "revisions": [{"from":8255794,"bases":["0xec2d115"],"interface":false,"value":false}], "properties": {
 }},
@@ -12857,6 +12879,9 @@
 }},
 "0x7945f8bd": {"name": "SequenceActionShakeMainCameraInstance", "revisions": [{"from":8255794,"bases":["0xfb677f88"],"interface":false,"value":false}], "properties": {
 }},
+"0x795b2883": {"revisions": [{"from":8440205,"bases":["0x965b45aa"],"interface":false,"value":false}], "properties": {
+ "0xe9d09163": {"revisions":[{"from":8440205,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]}
+}},
 "0x795bfcc0": {"name": "TargetFrameViewController", "revisions": [{"from":8255794,"to":8289811,"bases":["0xed511190"],"interface":false,"value":false},{"from":8301522,"to":8301522,"bases":["0xb28886e0"],"interface":false,"value":false},{"from":8306571,"bases":["0xed511190"],"interface":false,"value":false}], "properties": {
  "0x3b1c66a": {"name":"DrawAreaList","revisions":[{"from":8255794,"type":["Embed","0x0","0x0","0x3b1c66a"],"default":{"DrawRegions":[]}}]},
  "0x186be64c": {"name":"HealthMeter","revisions":[{"from":8255794,"type":["Embed","0x0","0x0","0x186be64c"],"default":{"FadeBar":"0x0","ValueText":"0x0","Meter":"0x0","fadeSpeed":0.5}}]},
@@ -16108,6 +16133,8 @@
 }},
 "0x964d6c11": {"name": "SeqInputWindSpeed", "revisions": [{"from":8255794,"bases":["0x8930818a"],"interface":false,"value":false}], "properties": {
 }},
+"0x965b45aa": {"revisions": [{"from":8440205,"bases":["0xa1d4a337"],"interface":true,"value":false}], "properties": {
+}},
 "0x9669855a": {"name": "TFTEventHubSkillTreeSummaryModal", "revisions": [{"from":8255794,"bases":["0xed511190"],"interface":false,"value":false}], "properties": {
  "0xb0dab8f": {"name":"SceneRoot","revisions":[{"from":8255794,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]},
  "0xc98814e": {"revisions":[{"from":8255794,"type":["Color","0x0","0x0","0x0"],"default":[0,0,0,255]}]},
@@ -17396,11 +17423,11 @@
  "0x82ad3a6e": {"name":"Sliver","revisions":[{"from":8255794,"type":["Link","0x0","0x0","0x62fa6cad"],"default":"0x0"}]}
 }},
 "0xa1d4a337": {"revisions": [{"from":8427975,"bases":[],"interface":true,"value":false}], "properties": {
- "0xacde5e2": {"revisions":[{"from":8427975,"type":["String","0x0","0x0","0x0"]}]},
- "0x2c51b39c": {"revisions":[{"from":8427975,"type":["Color","0x0","0x0","0x0"]}]},
+ "0xacde5e2": {"revisions":[{"from":8427975,"to":8435017,"type":["String","0x0","0x0","0x0"]}]},
+ "0x2c51b39c": {"revisions":[{"from":8427975,"to":8435017,"type":["Color","0x0","0x0","0x0"]}]},
  "0x2c9b7f0c": {"name":"Guid","revisions":[{"from":8427975,"type":["String","0x0","0x0","0x0"]}]},
- "0x546ccf74": {"revisions":[{"from":8427975,"type":["Color","0x0","0x0","0x0"]}]},
- "0x8f31623d": {"revisions":[{"from":8427975,"type":["File","0x0","0x0","0x0"]}]},
+ "0x546ccf74": {"revisions":[{"from":8427975,"to":8435017,"type":["Color","0x0","0x0","0x0"]}]},
+ "0x8f31623d": {"revisions":[{"from":8427975,"to":8435017,"type":["File","0x0","0x0","0x0"]}]},
  "0x90a034e1": {"revisions":[{"from":8427975,"type":["U32","0x0","0x0","0x0"]}]},
  "0xff8ee351": {"revisions":[{"from":8427975,"type":["String","0x0","0x0","0x0"]}]}
 }},
@@ -18284,7 +18311,7 @@
 "0xaab3465e": {"revisions": [{"from":8255794,"bases":["0xb98830a1"],"interface":false,"value":false}], "properties": {
  "0xe7e19b94": {"name":"option","revisions":[{"from":8255794,"type":["Link","0x0","0x0","0x808c79e4"],"default":"0x0"}]}
 }},
-"0xaab5af10": {"revisions": [{"from":8377539,"bases":[],"interface":false,"value":false}], "properties": {
+"0xaab5af10": {"revisions": [{"from":8377539,"to":8435017,"bases":[],"interface":false,"value":false}], "properties": {
 }},
 "0xaabb56b2": {"name": "CustomTableSet", "revisions": [{"from":8255794,"bases":["0xf6b622c6"],"interface":false,"value":false}], "properties": {
 }},
@@ -20065,6 +20092,10 @@
  "0xef85fb92": {"name":"CharacterRecords","revisions":[{"from":8255794,"type":["List2","0x0","Hash","0x0"],"default":[]}]}
 }},
 "0xbab6fe0f": {"revisions": [{"from":8427975,"bases":["0xa1d4a337"],"interface":false,"value":false}], "properties": {
+ "0xacde5e2": {"revisions":[{"from":8440205,"type":["String","0x0","0x0","0x0"],"default":""}]},
+ "0x2c51b39c": {"revisions":[{"from":8440205,"type":["Color","0x0","0x0","0x0"],"default":[0,0,0,255]}]},
+ "0x546ccf74": {"revisions":[{"from":8440205,"type":["Color","0x0","0x0","0x0"],"default":[0,0,0,255]}]},
+ "0x8f31623d": {"revisions":[{"from":8440205,"type":["File","0x0","0x0","0x0"],"default":"0x0"}]}
 }},
 "0xbad95a7a": {"name": "RScript", "revisions": [{"from":8255794,"bases":[],"interface":true,"value":false}], "properties": {
  "0x4c19c9cb": {"revisions":[{"from":8255794,"type":["I32","0x0","0x0","0x0"]}]},
@@ -20096,7 +20127,7 @@
 }},
 "0xbafcf76c": {"name": "CinematicCameraGeComponent", "revisions": [{"from":8255794,"bases":["0x3497f0cf"],"interface":false,"value":false}], "properties": {
 }},
-"0xbb022144": {"revisions": [{"from":8377539,"bases":[],"interface":false,"value":false}], "properties": {
+"0xbb022144": {"revisions": [{"from":8377539,"to":8435017,"bases":[],"interface":false,"value":false}], "properties": {
 }},
 "0xbb04e22d": {"revisions": [{"from":8255794,"bases":["0xee35f912"],"interface":false,"value":false}], "properties": {
  "0x3d6a5a2": {"revisions":[{"from":8255794,"type":["String","0x0","0x0","0x0"],"default":""}]},
@@ -22714,6 +22745,10 @@
  "0x19385305": {"revisions":[{"from":8277638,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]},
  "0x1d369c29": {"name":"objectPath","revisions":[{"from":8277638,"type":["List2","0x0","Hash","0x0"],"default":[]}]}
 }},
+"0xd39db8c4": {"revisions": [{"from":8440205,"bases":[],"interface":false,"value":false}], "properties": {
+ "0xdba4cb3": {"name":"radius","revisions":[{"from":8440205,"type":["F32","0x0","0x0","0x0"],"default":0.0}]},
+ "0x14c8d3ca": {"name":"offset","revisions":[{"from":8440205,"type":["Vec2","0x0","0x0","0x0"],"default":[0.0,0.0]}]}
+}},
 "0xd3b5a3d5": {"name": "MultipleEventsWithinTimeConstraintInfo", "revisions": [{"from":8255794,"bases":["0xa1cf56e"],"interface":false,"value":false}], "properties": {
  "0x511bd41d": {"name":"NumberToPassChallenge","revisions":[{"from":8255794,"type":["U32","0x0","0x0","0x0"],"default":1}]},
  "0x8e47bc73": {"name":"DurationTotrack","revisions":[{"from":8255794,"type":["F32","0x0","0x0","0x0"],"default":20.0}]}
@@ -25111,6 +25146,10 @@
  "0xcac1b6d2": {"name":"Coefficient","revisions":[{"from":8255794,"type":["F32","0x0","0x0","0x0"],"default":0.0}]}
 }},
 "0xe982827c": {"revisions": [{"from":8427975,"bases":["0xa1d4a337"],"interface":false,"value":false}], "properties": {
+ "0xacde5e2": {"revisions":[{"from":8440205,"type":["String","0x0","0x0","0x0"],"default":""}]},
+ "0x2c51b39c": {"revisions":[{"from":8440205,"type":["Color","0x0","0x0","0x0"],"default":[0,0,0,255]}]},
+ "0x546ccf74": {"revisions":[{"from":8440205,"type":["Color","0x0","0x0","0x0"],"default":[0,0,0,255]}]},
+ "0x8f31623d": {"revisions":[{"from":8440205,"type":["File","0x0","0x0","0x0"],"default":"0x0"}]}
 }},
 "0xe985e7c6": {"name": "ClipBaseData", "revisions": [{"from":8255794,"bases":[],"interface":true,"value":false}], "properties": {
  "0x89d34040": {"name":"mAnimationInterruptionGroupNames","revisions":[{"from":8255794,"type":["List","0x0","Hash","0x0"]}]},
@@ -25603,6 +25642,16 @@
  "0x1e3fcd64": {"name":"MinionsAreValid","revisions":[{"from":8255794,"type":["Bool","0x0","0x0","0x0"],"default":true}]},
  "0x47bac313": {"name":"ChampionsAreValid","revisions":[{"from":8255794,"type":["Bool","0x0","0x0","0x0"],"default":true}]},
  "0xd5e57340": {"name":"TurretsAreValid","revisions":[{"from":8255794,"type":["Bool","0x0","0x0","0x0"],"default":false}]}
+}},
+"0xee177ff8": {"revisions": [{"from":8440205,"bases":[],"interface":false,"value":false}], "properties": {
+ "0xd541005": {"revisions":[{"from":8440205,"type":["F32","0x0","0x0","0x0"],"default":1500.0}]},
+ "0x18307f1f": {"revisions":[{"from":8440205,"type":["F32","0x0","0x0","0x0"],"default":-0.10999999940395355}]},
+ "0x22ef35ab": {"revisions":[{"from":8440205,"type":["I32","0x0","0x0","0x0"],"default":3}]},
+ "0x7d8e88d4": {"revisions":[{"from":8440205,"type":["F32","0x0","0x0","0x0"],"default":30.0}]},
+ "0x8204ce90": {"revisions":[{"from":8440205,"type":["F32","0x0","0x0","0x0"],"default":2.0}]},
+ "0x83c8cee0": {"revisions":[{"from":8440205,"type":["F32","0x0","0x0","0x0"],"default":0.25}]},
+ "0x8aece3bc": {"revisions":[{"from":8440205,"type":["Bool","0x0","0x0","0x0"],"default":true}]},
+ "0xcca14c2e": {"revisions":[{"from":8440205,"type":["F32","0x0","0x0","0x0"],"default":25.0}]}
 }},
 "0xee18633d": {"name": "CursorConfig", "revisions": [{"from":8255794,"bases":[],"interface":false,"value":false}], "properties": {
  "0x515b6ab": {"name":"mTeamContextCursors","revisions":[{"from":8255794,"type":["List","0x3","Embed","0xef4e0fb1"],"default":[{"mData":[{"mColorblindTextureName":"","mHotSpot":[0.0,0.0],"mTargetChampionsOnlyTextureName":"","mColorblindTargetChampionsOnlyTextureName":"","mTextureName":""},{"mColorblindTextureName":"","mHotSpot":[0.0,0.0],"mTargetChampionsOnlyTextureName":"","mColorblindTargetChampionsOnlyTextureName":"","mTextureName":""},{"mColorblindTextureName":"","mHotSpot":[0.0,0.0],"mTargetChampionsOnlyTextureName":"","mColorblindTargetChampionsOnlyTextureName":"","mTextureName":""}]},{"mData":[{"mColorblindTextureName":"","mHotSpot":[0.0,0.0],"mTargetChampionsOnlyTextureName":"","mColorblindTargetChampionsOnlyTextureName":"","mTextureName":""},{"mColorblindTextureName":"","mHotSpot":[0.0,0.0],"mTargetChampionsOnlyTextureName":"","mColorblindTargetChampionsOnlyTextureName":"","mTextureName":""},{"mColorblindTextureName":"","mHotSpot":[0.0,0.0],"mTargetChampionsOnlyTextureName":"","mColorblindTargetChampionsOnlyTextureName":"","mTextureName":""}]},{"mData":[{"mColorblindTextureName":"","mHotSpot":[0.0,0.0],"mTargetChampionsOnlyTextureName":"","mColorblindTargetChampionsOnlyTextureName":"","mTextureName":""},{"mColorblindTextureName":"","mHotSpot":[0.0,0.0],"mTargetChampionsOnlyTextureName":"","mColorblindTargetChampionsOnlyTextureName":"","mTextureName":""},{"mColorblindTextureName":"","mHotSpot":[0.0,0.0],"mTargetChampionsOnlyTextureName":"","mColorblindTargetChampionsOnlyTextureName":"","mTextureName":""}]}]}]},

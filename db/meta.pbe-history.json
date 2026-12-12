@@ -1,7 +1,7 @@
 {
 "formatVersion": 1,
 "hashSource": {"fetchedAt":"2026-10-05T10:07:55Z","bintypes":{"url":"https://raw.communitydragon.org/data/hashes/lol/hashes.bintypes.txt","entries":3825},"binfields":{"url":"https://raw.communitydragon.org/data/hashes/lol/hashes.binfields.txt","entries":10096}},
-"latest": 8470040,
+"latest": 8474928,
 "versions": [
 {"patch":"16.21","build":8255794},
 {"patch":"16.21","build":8260843},
@@ -38,7 +38,8 @@
 {"patch":"16.24","build":8447084},
 {"patch":"17.1","build":8460050},
 {"patch":"17.1","build":8465341},
-{"patch":"17.1","build":8470040}
+{"patch":"17.1","build":8470040},
+{"patch":"17.1","build":8474928}
 ],
 "externalTypeNames": {
 },
@@ -6578,6 +6579,7 @@
  "0x8d39bde6": {"name":"name","revisions":[{"from":8255794,"type":["String","0x0","0x0","0x0"],"default":""}]},
  "0xa1d375b5": {"name":"ShaderModel","revisions":[{"from":8255794,"type":["U8","0x0","0x0","0x0"],"default":0}]},
  "0xb0afcae5": {"name":"BindLocation","revisions":[{"from":8255794,"type":["U32","0x0","0x0","0x0"],"default":1}]},
+ "0xbc141088": {"revisions":[{"from":8474928,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
  "0xc78ddf4e": {"name":"IsCurrentFramebufferDepthRead","revisions":[{"from":8255794,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
  "0xd37fa39a": {"name":"PlatformMask","revisions":[{"from":8255794,"type":["U32","0x0","0x0","0x0"],"default":0}]},
  "0xec5a120e": {"name":"ElementCount","revisions":[{"from":8255794,"type":["U8","0x0","0x0","0x0"],"default":4}]}
@@ -8826,6 +8828,14 @@
 }},
 "0x4ccbdd5b": {"name": "FacingAndMovementAngleParametricUpdater", "revisions": [{"from":8255794,"bases":["0xec2d115"],"interface":false,"value":false}], "properties": {
 }},
+"0x4cd86e67": {"revisions": [{"from":8474928,"bases":["0x3f47efa"],"interface":false,"value":false}], "properties": {
+ "0xec73db1": {"revisions":[{"from":8474928,"type":["F32","0x0","0x0","0x0"],"default":0.0}]},
+ "0x1d215c8f": {"revisions":[{"from":8474928,"type":["U32","0x0","0x0","0x0"],"default":2048}]},
+ "0x229559b5": {"revisions":[{"from":8474928,"type":["F32","0x0","0x0","0x0"],"default":1.0}]},
+ "0x3af4e5b3": {"revisions":[{"from":8474928,"type":["F32","0x0","0x0","0x0"],"default":0.0}]},
+ "0xb4d601c5": {"revisions":[{"from":8474928,"type":["F32","0x0","0x0","0x0"],"default":1.0}]},
+ "0xcf410ac4": {"revisions":[{"from":8474928,"type":["F32","0x0","0x0","0x0"],"default":2.0}]}
+}},
 "0x4ce08984": {"name": "ByCharLevelNamedDataValueBreakpointsCalculationPart", "revisions": [{"from":8255794,"bases":["0x12626bff"],"interface":false,"value":false}], "properties": {
  "0x91d404a5": {"name":"Level1DataValue","revisions":[{"from":8255794,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]},
  "0x9823b29a": {"name":"DataValueBreakpoints","revisions":[{"from":8255794,"type":["List2","0x0","Embed","0x333530c"],"default":[]}]},
@@ -8968,7 +8978,8 @@
 }},
 "0x4ebb680d": {"revisions": [{"from":8255794,"bases":[],"interface":false,"value":false}], "properties": {
  "0x8372a51a": {"revisions":[{"from":8255794,"type":["String","0x0","0x0","0x0"],"default":""}]},
- "0xd91b03cd": {"revisions":[{"from":8255794,"type":["String","0x0","0x0","0x0"],"default":""}]}
+ "0x83cccb6d": {"revisions":[{"from":8474928,"type":["Link","0x0","0x0","0x83cccb6d"],"default":"0x0"}]},
+ "0xd91b03cd": {"revisions":[{"from":8255794,"to":8470040,"type":["String","0x0","0x0","0x0"],"default":""}]}
 }},
 "0x4ec57116": {"revisions": [{"from":8255794,"bases":["0x70cf2e7"],"interface":false,"value":false}], "properties": {
  "0xbac86ec1": {"revisions":[{"from":8255794,"type":["U32","0x0","0x0","0x0"],"default":0}]}
@@ -14997,7 +15008,9 @@
  "0x6596cc94": {"revisions":[{"from":8316254,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]},
  "0x7e1284d1": {"revisions":[{"from":8316254,"type":["Bool","0x0","0x0","0x0"],"default":true}]},
  "0x85dd4742": {"revisions":[{"from":8316254,"type":["U32","0x0","0x0","0x0"],"default":1}]},
- "0xc79e8b8c": {"revisions":[{"from":8316254,"type":["F32","0x0","0x0","0x0"],"default":0.0}]}
+ "0xc79e8b8c": {"revisions":[{"from":8316254,"type":["F32","0x0","0x0","0x0"],"default":0.0}]},
+ "0xe6b3f3d5": {"revisions":[{"from":8474928,"type":["U32","0x0","0x0","0x0"],"default":0}]},
+ "0xf08a0574": {"revisions":[{"from":8474928,"type":["Bool","0x0","0x0","0x0"],"default":true}]}
 }},
 "0x8a63c32f": {"name": "OffScreenPOIViewController", "revisions": [{"from":8255794,"to":8289811,"bases":["0xed511190"],"interface":false,"value":false},{"from":8301522,"to":8301522,"bases":["0xb28886e0"],"interface":false,"value":false},{"from":8306571,"bases":["0xed511190"],"interface":false,"value":false}], "properties": {
  "0x8dc7d3": {"name":"ChampionPortraitScene","revisions":[{"from":8255794,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]},
@@ -15536,16 +15549,19 @@
  "0x2fe4ac1d": {"revisions":[{"from":8255794,"type":["String","0x0","0x0","0x0"],"default":""}]},
  "0x37b0db9b": {"revisions":[{"from":8255794,"type":["Option","0x0","String","0x0"],"default":null}]},
  "0x38b0dd2e": {"revisions":[{"from":8255794,"type":["Option","0x0","String","0x0"],"default":null}]},
+ "0x38f1942b": {"revisions":[{"from":8474928,"type":["Option","0x0","F32","0x0"],"default":null}]},
  "0x3ba8d0a7": {"revisions":[{"from":8255794,"type":["U64","0x0","0x0","0x0"],"default":0}]},
  "0x3d041bb6": {"revisions":[{"from":8255794,"type":["Option","0x0","F32","0x0"],"default":null}]},
  "0x481aba4e": {"revisions":[{"from":8255794,"type":["I32","0x0","0x0","0x0"],"default":0}]},
  "0x492eea1d": {"revisions":[{"from":8255794,"type":["Option","0x0","String","0x0"],"default":null}]},
  "0x4cef85bf": {"revisions":[{"from":8255794,"type":["Option","0x0","Bool","0x0"],"default":null}]},
  "0x532ad7ee": {"revisions":[{"from":8255794,"type":["Option","0x0","String","0x0"],"default":null}]},
+ "0x5ae87c1f": {"revisions":[{"from":8474928,"type":["Option","0x0","F32","0x0"],"default":null}]},
  "0x5d4cc92c": {"revisions":[{"from":8255794,"type":["Option","0x0","String","0x0"],"default":null}]},
  "0x6177d6b3": {"revisions":[{"from":8255794,"type":["Option","0x0","String","0x0"],"default":null}]},
  "0x6277d846": {"revisions":[{"from":8255794,"type":["Option","0x0","String","0x0"],"default":null}]},
  "0x62a11db1": {"revisions":[{"from":8255794,"type":["Option","0x0","String","0x0"],"default":null}]},
+ "0x66f2fef5": {"revisions":[{"from":8474928,"type":["Option","0x0","F32","0x0"],"default":null}]},
  "0x6eb13a75": {"revisions":[{"from":8255794,"type":["Option","0x0","String","0x0"],"default":null}]},
  "0x6f26b5ea": {"revisions":[{"from":8255794,"type":["Option","0x0","U64","0x0"],"default":null}]},
  "0x7452cab9": {"revisions":[{"from":8255794,"type":["Option","0x0","String","0x0"],"default":null}]},
@@ -15747,6 +15763,9 @@
 "0x91b37a79": {"name": "ConceptBlockBase", "revisions": [{"from":8255794,"bases":["0x3c2ab5b0"],"interface":true,"value":false}], "properties": {
  "0x7c8a1308": {"name":"ConceptObject","revisions":[{"from":8255794,"type":["Pointer","0x0","0x0","0x662c1ec3"]}]}
 }},
+"0x91c0c5d0": {"revisions": [{"from":8474928,"bases":["0x44f9e6c"],"interface":false,"value":false}], "properties": {
+ "0xa4438071": {"revisions":[{"from":8474928,"type":["List2","0x0","Hash","0x0"],"default":[]}]}
+}},
 "0x91c2a2c7": {"name": "MinimapIconBehavior", "revisions": [{"from":8255794,"bases":[],"interface":true,"value":false}], "properties": {
  "0x2fa0fd0d": {"name":"duration","revisions":[{"from":8255794,"type":["F32","0x0","0x0","0x0"]}]}
 }},
@@ -15917,6 +15936,8 @@
 "0x92f4ecee": {"name": "VectorTableSet", "revisions": [{"from":8255794,"bases":["0xf6b622c6"],"interface":false,"value":false}], "properties": {
 }},
 "0x9316b8d7": {"revisions": [{"from":8255794,"bases":["0x1fac8b64"],"interface":false,"value":false}], "properties": {
+}},
+"0x931888af": {"revisions": [{"from":8474928,"bases":["0xc7a79d2b"],"interface":false,"value":false}], "properties": {
 }},
 "0x931b791e": {"name": "MapActionPlayPostEffect", "revisions": [{"from":8255794,"bases":["0xcbcee203"],"interface":false,"value":false}], "properties": {
  "0x2fa0fd0d": {"name":"duration","revisions":[{"from":8255794,"type":["F32","0x0","0x0","0x0"],"default":0.0}]},
@@ -21508,7 +21529,7 @@
 "0xc83eb239": {"name": "IsInShopRangeBoolDriver", "revisions": [{"from":8255794,"bases":["0x7a851cd8"],"interface":false,"value":false}], "properties": {
 }},
 "0xc8400f38": {"name": "LolKeybindSet", "revisions": [{"from":8255794,"bases":["0x5307f5e1"],"interface":false,"value":false}], "properties": {
- "0x12d8e384": {"name":"events","revisions":[{"from":8255794,"type":["List2","0x0","Link","0x889fe194"],"default":[]}]},
+ "0x12d8e384": {"name":"events","revisions":[{"from":8255794,"to":8470040,"type":["List2","0x0","Link","0x889fe194"],"default":[]}]},
  "0x5ff6cd50": {"revisions":[{"from":8255794,"type":["List2","0x0","Pointer","0x7f631ac9"],"default":[]}]},
  "0x72fce42a": {"revisions":[{"from":8255794,"type":["List2","0x0","Pointer","0x811d959e"],"default":[]}]},
  "0x815ebffc": {"revisions":[{"from":8255794,"type":["List2","0x0","Pointer","0x811d959e"],"default":[]}]},

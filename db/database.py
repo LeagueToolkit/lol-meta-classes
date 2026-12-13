@@ -142,10 +142,11 @@ class 0x150d1b92():
     0xe38f54f7: (U32, 0x0, 0x0, 0x0) = 16384
     pass
 
+class 0x156b6374(0x9cab53b2):
+    pass
+
 class 0x15898c52(IGeComponentDef):
-    0x5cfe86e8: (F32, 0x0, 0x0, 0x0) = 0.5
-    0x8204ce90: (F32, 0x0, 0x0, 0x0) = 2.0
-    0xc13228c4: (F32, 0x0, 0x0, 0x0) = 25.0
+    0xee177ff8: (Link, 0x0, 0x0, 0xee177ff8) = "0x0"
     pass
 
 class 0x159bf4ba(0x7319918a):
@@ -234,6 +235,13 @@ class 0x1742fda9(0xb87473b5):
 class 0x1778b398():
     Group: (Link, 0x0, 0x0, 0xb26bd951) = "0x0"
     name: (Hash, 0x0, 0x0, 0x0) = "0x0"
+    pass
+
+class 0x17d38885(0x965b45aa):
+    0x2c51b39c: (Color, 0x0, 0x0, 0x0) = [0,0,0,255]
+    0x546ccf74: (Color, 0x0, 0x0, 0x0) = [0,0,0,255]
+    0x8f31623d: (File, 0x0, 0x0, 0x0) = "0x0"
+    0xacde5e2: (String, 0x0, 0x0, 0x0) = ""
     pass
 
 class 0x17d73579(BaseLoadoutData):
@@ -466,6 +474,13 @@ class 0x1f5bef59():
 class 0x1f671180(BaseParams):
     pass
 
+class 0x1f963691():
+    DefaultValue: (Pointer, 0x0, 0x0, 0x3b8d8b3f) = null
+    name: (String, 0x0, 0x0, 0x0) = ""
+    SchemaFieldId: (Hash, 0x0, 0x0, 0x0) = "0x0"
+    states: (List2, 0x0, Embed, 0x543bcfc2) = []
+    pass
+
 class 0x1fb61ff0(IOptionItemFilter):
     pass
 
@@ -531,7 +546,7 @@ class 0x20ff220e():
     pass
 
 class 0x213ccd36():
-    EventName: (U32, 0x0, 0x0, 0x0) = 477
+    EventName: (U32, 0x0, 0x0, 0x0) = 479
     0x30963364: (List, 0x0, Embed, RotatingBanner) = []
     DurationSeconds: (F32, 0x0, 0x0, 0x0) = 0.0
     pass
@@ -616,6 +631,11 @@ class 0x2330a302():
     pass
 
 class 0x23482a0a():
+    pass
+
+class 0x237e2acc(0x8a4a4963):
+    0x26b603f: (U32, 0x0, 0x0, 0x0) = 0
+    value: (Bool, 0x0, 0x0, 0x0) = true
     pass
 
 class 0x239188d5():
@@ -849,6 +869,11 @@ class 0x2af4e3d0(InputEventBoolKeybind):
 class 0x2b00c366(TftPassRewardBase):
     type: (String, 0x0, 0x0, 0x0)
     typeId: (String, 0x0, 0x0, 0x0)
+    pass
+
+class 0x2b25ff73(0x7595d615):
+    0x19385305: (Embed, 0x0, 0x0, 0x550670f) = {"0x19385305":"0x0","objectPath":[]}
+    0xae04e597: (Hash, 0x0, 0x0, 0x0) = "0x0"
     pass
 
 class 0x2b261f42():
@@ -1132,6 +1157,14 @@ class 0x3443461e():
     Group: (String, 0x0, 0x0, 0x0) = ""
     pass
 
+class 0x34728c86(ViewController):
+    Scene: (Hash, 0x0, 0x0, 0x0) = "0x0"
+    eyeCandy: (Bool, 0x0, 0x0, 0x0) = false
+    Loadable: (Link, 0x0, 0x0, UiPropertyLoadable) = "0x0"
+    SkinID: (U32, 0x0, 0x0, 0x0) = 0
+    0x9e95955d: (Hash, 0x0, 0x0, 0x0) = "0x0"
+    pass
+
 class 0x349845d9(ViewControllerFilterI):
     TFTSetData: (String, 0x0, 0x0, 0x0) = ""
     pass
@@ -1389,6 +1422,11 @@ class 0x3a8e6763(OptionTemplateBase):
     HotkeyButtonTextSmall: (Hash, 0x0, 0x0, 0x0) = "0x0"
     HotkeyQuickCastButtonDefinition: (Hash, 0x0, 0x0, 0x0) = "0x0"
     KeysList: (List2, 0x0, Embed, 0x30ed049a) = []
+    pass
+
+class 0x3aa7d285():
+    0x2bbc01ad: (Link, 0x0, 0x0, 0x3069f601) = "0x0"
+    tag: (Hash, 0x0, 0x0, 0x0) = "0x0"
     pass
 
 class 0x3ab4ee7c():
@@ -1750,16 +1788,6 @@ class 0x42edcef3(OptionTemplateBase):
     0xe07bb3c7: (Hash, 0x0, 0x0, 0x0) = "0x0"
     pass
 
-class 0x43015d6(IGameModeConfigClient):
-    0x39e6c4ed: (F32, 0x0, 0x0, 0x0) = 0.0
-    0x6610daeb: (F32, 0x0, 0x0, 0x0) = 300.0
-    0x772d5d4f: (F32, 0x0, 0x0, 0x0) = 0.0
-    0x9c24295f: (F32, 0x0, 0x0, 0x0) = 0.0
-    0xb08c85c: (F32, 0x0, 0x0, 0x0) = 1200.0
-    0xca216a7d: (F32, 0x0, 0x0, 0x0) = 0.5
-    0xcc1ba2b6: (Bool, 0x0, 0x0, 0x0) = true
-    pass
-
 class 0x43548f46():
     tag: (Link, 0x0, 0x0, TftDisplayTag) = "0x0"
     Show: (Bool, 0x0, 0x0, 0x0) = false
@@ -1920,6 +1948,13 @@ class 0x487b1677():
 class 0x48c497b7(UISceneViewPane):
     pass
 
+class 0x48d8c18d(IGameModeConfig):
+    0x1ad40789: (String, 0x0, 0x0, 0x0) = "play_vo_Announcer_Chili_SummonersRift_"
+    objectPath: (Hash, 0x0, 0x0, 0x0) = "0x0"
+    AnnouncerQueueConfigs: (Embed, 0x0, 0x0, AudioQueueConfigList) = {"queues":[]}
+    AnnouncerVoEvents: (Embed, 0x0, 0x0, AnnouncerVoEvents) = {"0x539594a5":"0x0","0x64474c80":"0x0","0x6a4fa98c":"0x0","0x82b0866c":"0x0","0xba9bae76":[],"0xc0a99193":"0x0","0xd0cc4924":"0x0","0xd843863f":"0x0","Aced":"0x0","BaronKill":"0x0","BaronSolo":"0x0","BaronSpawn":"0x0","BaronSteal":"0x0","BountyEnded":"0x0","BountyStarting":"0x0","ChampionExecuted":"0x0","ChampionKill":"0x0","ChampionShutdown":"0x0","DragonKill":"0x0","DragonSolo":"0x0","DragonSteal":"0x0","ElderDragonKill":"0x0","ElderDragonSolo":"0x0","ElderDragonSteal":"0x0","ElderSpawn":"0x0","FirstBlood":"0x0","GameEnd":"0x0","GameStart":"0x0","GrubsKill":"0x0","GrubsSolo":"0x0","GrubsStolen":"0x0","InhibitorKill":"0x0","InhibitorRespawn":"0x0","InhibitorRespawnSoon":"0x0","KillingSpree":"0x0","MinionsSpawn":"0x0","MultiKill":"0x0","PentaKill":"0x0","PlayerDisconnect":"0x0","PlayerReconnect":"0x0","Respawn":"0x0","RiftHeraldKill":"0x0","RiftHeraldSolo":"0x0","RiftHeraldSpawn":"0x0","RiftHeraldSteal":"0x0","TowerKill":"0x0","VoidGatorKill":"0x0","VoidGatorSteal":"0x0"}
+    pass
+
 class 0x48db62d9(PropertyTraits):
     pass
 
@@ -2056,6 +2091,16 @@ class 0x4bf50f92(TftDisplayTag):
 
 class 0x4c1fe46e(0x7319918a):
     Source: (Link, 0x0, 0x0, SequenceObjectSelector) = "0x0"
+    pass
+
+class 0x4c834c46(0xb5754dad):
+    pass
+
+class 0x4cbef402(0xa1d4a337):
+    0x2c51b39c: (Color, 0x0, 0x0, 0x0) = [0,0,0,255]
+    0x546ccf74: (Color, 0x0, 0x0, 0x0) = [0,0,0,255]
+    0x8f31623d: (File, 0x0, 0x0, 0x0) = "0x0"
+    0xacde5e2: (String, 0x0, 0x0, 0x0) = ""
     pass
 
 class 0x4d80ee3d():
@@ -2257,6 +2302,13 @@ class 0x54019489(0x38749c0a):
     MaxAddedSpeed: (F32, 0x0, 0x0, 0x0) = 0.0
     pass
 
+class 0x543bcfc2():
+    values: (Pointer, 0x0, 0x0, 0x3b8d8b3f) = null
+    name: (String, 0x0, 0x0, 0x0) = ""
+    SchemaFieldId: (Hash, 0x0, 0x0, 0x0) = "0x0"
+    Condition: (Pointer, 0x0, 0x0, 0x7595d615) = null
+    pass
+
 class 0x544b6c60():
     0x3d6009ab: (Hash, 0x0, 0x0, 0x0) = "0x0"
     0x7c009eb5: (U8, 0x0, 0x0, 0x0) = 1
@@ -2296,6 +2348,11 @@ class 0x54d587a3():
 class 0x55047b08():
     TitleColor: (Color, 0x0, 0x0, 0x0) = [255,255,255,255]
     TitleTra: (String, 0x0, 0x0, 0x0) = ""
+    pass
+
+class 0x550670f():
+    0x19385305: (Hash, 0x0, 0x0, 0x0) = "0x0"
+    objectPath: (List2, 0x0, Hash, 0x0) = []
     pass
 
 class 0x55c61e96(BaseParams):
@@ -2427,6 +2484,7 @@ class 0x5a51b355():
     HitArea: (Hash, 0x0, 0x0, 0x0)
     StackText: (Hash, 0x0, 0x0, 0x0)
     CooldownEffects: (Embed, 0x0, 0x0, CooldownEffectUiData)
+    0xfaa6a9b0: (Bool, 0x0, 0x0, 0x0)
     pass
 
 class 0x5a7d5141():
@@ -2650,6 +2708,11 @@ class 0x5f582cf1(0xb5754dad):
 
 class 0x5f5925f1():
     TierBagEntries: (List2, 0x0, Embed, TftTierEntry) = []
+    pass
+
+class 0x5ffd1511():
+    0x9ccfbbe0: (List2, 0x0, Embed, 0xbee1f33b) = []
+    champion: (Hash, 0x0, 0x0, 0x0) = "0x0"
     pass
 
 class 0x6013d7c6():
@@ -3107,6 +3170,7 @@ class 0x6c6ea5cd():
     rotation: (F32, 0x0, 0x0, 0x0) = 0.0
     scale: (Vec2, 0x0, 0x0, 0x0) = [1.0,1.0]
     0xcbd2d62c: (Vec2, 0x0, 0x0, 0x0) = [0.0,0.0]
+    0xf1c308f6: (Vec2, 0x0, 0x0, 0x0) = [0.0,0.0]
     Pivot: (Vec2, 0x0, 0x0, 0x0) = [0.5,0.5]
     pass
 
@@ -3190,6 +3254,10 @@ class 0x6e97f980():
 
 class 0x6ec6ed80(IVfxVector3Driver):
     0xcc42a2fb: (Bool, 0x0, 0x0, 0x0) = false
+    pass
+
+class 0x6ec7d01b(GameEntityBlock):
+    EntityTemplate: (Link, 0x0, 0x0, GameEntityTemplate) = "0x0"
     pass
 
 class 0x6efc1017(IMilestoneBehavior):
@@ -3284,6 +3352,11 @@ class 0x73b4a2eb():
     items: (List2, 0x0, Embed, 0x3b8d8b3f) = []
     pass
 
+class 0x73bfb500():
+    0x48d8c18d: (Link, 0x0, 0x0, 0x48d8c18d) = "0x0"
+    MusicProfile: (Link, 0x0, 0x0, MusicProfile) = "0x0"
+    pass
+
 class 0x73ec6468(0xf8cc0ea3):
     pass
 
@@ -3303,10 +3376,18 @@ class 0x7442c4c0():
 class 0x7468b64c():
     pass
 
+class 0x752a5f3e(IContextualCondition):
+    TimeWindow: (F32, 0x0, 0x0, 0x0) = 3.0
+    DamagePercent: (F32, 0x0, 0x0, 0x0) = 10.0
+    pass
+
 class 0x75582751(BaseParams):
     pass
 
 class 0x755a19ce():
+    pass
+
+class 0x7595d615():
     pass
 
 class 0x759c2f60():
@@ -3331,6 +3412,11 @@ class 0x75fb2c62(TftCutsceneClip):
     0x8e150514: (Bool, 0x0, 0x0, 0x0) = false
     GameObjectBlackboardName: (String, 0x0, 0x0, 0x0) = ""
     BlackboardAssociatedPlayers: (List2, 0x0, String, 0x0) = []
+    pass
+
+class 0x76190091():
+    0x70b6bf5: (List2, 0x0, String, 0x0) = []
+    Filters: (List2, 0x0, String, 0x0) = []
     pass
 
 class 0x7638f87c():
@@ -3450,6 +3536,10 @@ class 0x791d1108(0x7379bca6):
     Color: (Pointer, 0x0, 0x0, SpecificColorMaterialDriver) = null
     path: (File, 0x0, 0x0, 0x0) = "0x0"
     Material: (Pointer, 0x0, 0x0, 0xb76a119c) = null
+    pass
+
+class 0x795b2883(0x965b45aa):
+    0xe9d09163: (Hash, 0x0, 0x0, 0x0) = "0x0"
     pass
 
 class 0x79ca73e7():
@@ -4294,6 +4384,7 @@ class 0x8fbd7af9():
 
 class 0x8ffd7c61(UiElementGroupData):
     0x16efd7dc: (Bool, 0x0, 0x0, 0x0) = false
+    0x22c32f51: (Bool, 0x0, 0x0, 0x0) = false
     Enabled: (Bool, 0x0, 0x0, 0x0) = true
     Alpha: (F32, 0x0, 0x0, 0x0) = 1.0
     Position: (Pointer, 0x0, 0x0, UiPositionBase) = {}
@@ -4528,6 +4619,8 @@ class 0x9506323a(InputEventBoolKeybind):
     pass
 
 class 0x9583cf01(ChampionMusicEventTypeConcrete):
+    0x17c25966: (String, 0x0, 0x0, 0x0) = ""
+    0x229ba9e8: (Embed, 0x0, 0x0, AudioPriorityBehavior) = {"MaxQueueTimes":null,"TargetQueue":"0x0","disabled":false,"priority":0.5}
     TeamPriorityBehavior: (Embed, 0x0, 0x0, AudioPriorityBehavior) = {"MaxQueueTimes":null,"TargetQueue":"0x0","disabled":false,"priority":0.5}
     IndividualAssistedEvent: (String, 0x0, 0x0, 0x0) = ""
     IndividualSucceededEvent: (String, 0x0, 0x0, 0x0) = ""
@@ -4543,6 +4636,9 @@ class 0x9583cf01(ChampionMusicEventTypeConcrete):
 class 0x958b66ff():
     Scene: (U8, 0x0, 0x0, 0x0) = 80
     Show: (Bool, 0x0, 0x0, 0x0) = false
+    pass
+
+class 0x965b45aa(0xa1d4a337):
     pass
 
 class 0x968ce2ad():
@@ -4707,6 +4803,10 @@ class 0x9c5b78dd(ISkinAugmentLoadableModifier):
     ResourceResolver: (Pointer, 0x0, 0x0, 0x20194a16) = null
     pass
 
+class 0x9c5ce85f(0x7595d615):
+    Conditions: (List2, 0x0, Pointer, 0x7595d615) = []
+    pass
+
 class 0x9c5f3068():
     Trait: (Embed, 0x0, 0x0, TftMapTraitData) = {"ActiveIconColor":[0,0,0,255],"DecoratedName":"","IconPath":"0x0","description":"","displayName":""}
     pass
@@ -4726,6 +4826,12 @@ class 0x9c8a0477(ViewController):
     0xb7be8b79: (Embed, 0x0, 0x0, 0x6db33e0c) = {"0x12cef16b":null,"0x491204c2":{"0x241c258b":[0,0,0,255],"0x3c4b5c83":"","0x3ddb00":1.0,"0x44f732bc":"","0x8a73adc8":[0,0,0,255],"0x9d8818ba":[0,0,0,255],"0xb80d6251":[0,0,0,255],"0xf3c1ea09":[0,0,0,255],"0xfbe13398":"","CombatRequirementText":"0x0","CoreConditionTemplate":{"0x3845cab":[],"0x5bd8b396":"","0x829c2960":{},"0xcd3fd8ac":"","0xee10ba86":"","Frame":"0x0","Icon":"0x0","Progress":"0x0","RootGroup":"0x0","description":"0x0"},"HeaderGroup":"0x0","LayoutGroup":"0x0","LevelRequirementText":"0x0"},"0x829c2960":{},"Frame":"0x0","PortraitIcon":"0x0","RootGroup":"0x0","RowGroup":"0x0","TooltipRegion":"0x0","name":"0x0"}
     MilestoneNotificationToggle: (Hash, 0x0, 0x0, 0x0) = "0x0"
     Frame: (Hash, 0x0, 0x0, 0x0) = "0x0"
+    pass
+
+class 0x9cab53b2():
+    Guid: (String, 0x0, 0x0, 0x0)
+    value: (String, 0x0, 0x0, 0x0)
+    0x918a60c0: (String, 0x0, 0x0, 0x0)
     pass
 
 class 0x9cce6baf():
@@ -4920,6 +5026,12 @@ class 0xa1898a43(ModalDialogViewController):
     0xef2f194a: (Hash, 0x0, 0x0, 0x0) = "0x0"
     pass
 
+class 0xa1d4a337():
+    Guid: (String, 0x0, 0x0, 0x0)
+    0x90a034e1: (U32, 0x0, 0x0, 0x0)
+    0xff8ee351: (String, 0x0, 0x0, 0x0)
+    pass
+
 class 0xa1e28449(0x8685eb51):
     0xf9bce4c2: (Hash, 0x0, 0x0, 0x0) = "0x0"
     pass
@@ -4952,6 +5064,11 @@ class 0xa35db897():
     MaxPlays: (U32, 0x0, 0x0, 0x0) = 0
     BehaviorCooldown: (F32, 0x0, 0x0, 0x0) = 0.0
     LineCooldown: (F32, 0x0, 0x0, 0x0) = 0.0
+    pass
+
+class 0xa38b32a3():
+    CharacterRecord: (String, 0x0, 0x0, 0x0) = ""
+    Skin: (String, 0x0, 0x0, 0x0) = ""
     pass
 
 class 0xa3c3ae3c(ITftItemFilter):
@@ -5187,9 +5304,6 @@ class 0xaa3a17e9(MapAction):
 
 class 0xaab3465e(0xb98830a1):
     option: (Link, 0x0, 0x0, 0x808c79e4) = "0x0"
-    pass
-
-class 0xaab5af10():
     pass
 
 class 0xab02008c(0xa8a6ac21):
@@ -5524,6 +5638,13 @@ class 0xb16c4c30(0x2a99a254):
     0xf2e79214: (Link, 0x0, 0x0, SpellObject) = "0x0"
     pass
 
+class 0xb1bc3743(0x58ec86b0):
+    0x1c975bb1: (U32, 0x0, 0x0, 0x0) = 0
+    AudioBehavior: (Hash, 0x0, 0x0, 0x0) = "0x0"
+    0xa9c2b62f: (U32, 0x0, 0x0, 0x0) = 3
+    Filter: (Hash, 0x0, 0x0, 0x0) = "0x0"
+    pass
+
 class 0xb2430347():
     ManagedLayout: (Hash, 0x0, 0x0, 0x0) = "0x0"
     BackgroundTexture: (Hash, 0x0, 0x0, 0x0) = "0x0"
@@ -5799,6 +5920,13 @@ class 0xba9f6aca():
     TroveButton: (Hash, 0x0, 0x0, 0x0) = "0x0"
     pass
 
+class 0xbab6fe0f(0xa1d4a337):
+    0x2c51b39c: (Color, 0x0, 0x0, 0x0) = [0,0,0,255]
+    0x546ccf74: (Color, 0x0, 0x0, 0x0) = [0,0,0,255]
+    0x8f31623d: (File, 0x0, 0x0, 0x0) = "0x0"
+    0xacde5e2: (String, 0x0, 0x0, 0x0) = ""
+    pass
+
 class 0xbae016ad():
     Columns: (List2, 0x0, U8, 0x0) = []
     pass
@@ -5807,9 +5935,6 @@ class 0xbaf9ac75():
     0xb490894c: (List2, 0x0, U32, 0x0) = []
     0xf128c9be: (Map, U32, Embed, 0x3b2ba6c0) = {}
     0xfab10bb2: (String, 0x0, 0x0, 0x0) = ""
-    pass
-
-class 0xbb022144():
     pass
 
 class 0xbb04e22d(TftConditionData):
@@ -5987,6 +6112,15 @@ class 0xbec5ee23(0x41bb3fd7):
     SourceVariable: (Hash, 0x0, 0x0, 0x0) = "0x0"
     pass
 
+class 0xbee1f33b():
+    0x16206625: (U32, 0x0, 0x0, 0x0) = 0
+    0x221a937c: (List2, 0x0, Hash, 0x0) = []
+    0x70b6bf5: (List2, 0x0, Hash, 0x0) = []
+    0x78a3904: (I32, 0x0, 0x0, 0x0) = -1
+    Filters: (List2, 0x0, Hash, 0x0) = []
+    0xe1e4263c: (List2, 0x0, String, 0x0) = []
+    pass
+
 class 0xbef2c2b0():
     Group: (Hash, 0x0, 0x0, 0x0) = "0x0"
     modifier: (Hash, 0x0, 0x0, 0x0) = "0x0"
@@ -6094,6 +6228,10 @@ class 0xc29d5ff(ViewController):
     SpectateButton: (Hash, 0x0, 0x0, 0x0) = "0x0"
     pass
 
+class 0xc2a2b406(GameEntityBlock):
+    EntityTemplate: (Link, 0x0, 0x0, GameEntityTemplate) = "0x0"
+    pass
+
 class 0xc2afdb3d(0xaa0bf832):
     Icon: (Link, 0x0, 0x0, GameEntityIconData) = "0x0"
     pass
@@ -6141,6 +6279,11 @@ class 0xc4587d4a():
     UnselectedDefault: (String, 0x0, 0x0, 0x0) = ""
     pass
 
+class 0xc4f9e0e(0x7595d615):
+    0x19385305: (Embed, 0x0, 0x0, 0xd3424391) = {"0x19385305":"0x0","objectPath":[]}
+    0xae04e597: (Bool, 0x0, 0x0, 0x0) = true
+    pass
+
 class 0xc5d432c3(InputEventBoolKeybind):
     0x961bc309: (I32, 0x0, 0x0, 0x0) = 0
     pass
@@ -6172,6 +6315,15 @@ class 0xc6641bed():
     pass
 
 class 0xc66dcba5(UiMetricTypeSimpleI):
+    pass
+
+class 0xc67a6362():
+    0x3c9b0f85: (List2, 0x0, Hash, 0x0) = []
+    0x5c245453: (List2, 0x0, Hash, 0x0) = []
+    0x6f008739: (Bool, 0x0, 0x0, 0x0) = false
+    0x992bf79: (Bool, 0x0, 0x0, 0x0) = false
+    0xdc41ac4c: (Bool, 0x0, 0x0, 0x0) = true
+    0xf627c9f7: (Map, String, I32, 0x0) = {}
     pass
 
 class 0xc685a3b6(VfxPhysicsModifierBase):
@@ -6406,6 +6558,10 @@ class 0xcc2c0827():
     0xd3467f57: (Hash, 0x0, 0x0, 0x0) = "0x0"
     pass
 
+class 0xcc2e409d(0xf77593b5):
+    0x26b603f: (U32, 0x0, 0x0, 0x0) = 0
+    pass
+
 class 0xccf60865(IGameModeConfig):
     0xe5e7428f: (Map, Hash, Pointer, JadeItemRecommendations) = {}
     pass
@@ -6443,6 +6599,10 @@ class 0xd07fc429():
     SpineAnimation: (Embed, 0x0, 0x0, 0xd31bbf89) = {"AnimationName":"","DelayTime":0.0,"Loop":false,"SpeedScale":1.0,"TrackIndex":0}
     0x34e801f5: (String, 0x0, 0x0, 0x0) = ""
     0x37c0686c: (String, 0x0, 0x0, 0x0) = ""
+    pass
+
+class 0xd098c93f(0x7595d615):
+    Condition: (Pointer, 0x0, 0x0, 0x7595d615) = null
     pass
 
 class 0xd0b5e9b(BaseParams):
@@ -6490,6 +6650,12 @@ class 0xd25f84b0(ILoadoutInfoPanel):
     ItemIconText: (Hash, 0x0, 0x0, 0x0) = "0x0"
     ItemIcon: (Hash, 0x0, 0x0, 0x0) = "0x0"
     FavoriteButtonDefinition: (Hash, 0x0, 0x0, 0x0) = "0x0"
+    pass
+
+class 0xd26af460(0x8a4a4963):
+    0x26b603f: (U32, 0x0, 0x0, 0x0) = 0
+    value: (I64, 0x0, 0x0, 0x0) = 0
+    Operator: (U32, 0x0, 0x0, 0x0) = 3
     pass
 
 class 0xd2b529c():
@@ -6547,6 +6713,11 @@ class 0xd37b1519():
 class 0xd39980cd():
     0x19385305: (Hash, 0x0, 0x0, 0x0) = "0x0"
     objectPath: (List2, 0x0, Hash, 0x0) = []
+    pass
+
+class 0xd39db8c4():
+    offset: (Vec2, 0x0, 0x0, 0x0) = [0.0,0.0]
+    radius: (F32, 0x0, 0x0, 0x0) = 0.0
     pass
 
 class 0xd428e2c8(IGameModeConfigClient):
@@ -6737,6 +6908,10 @@ class 0xd974ea3(TftMapConditionData):
 
 class 0xd97f9bd3(TftCutsceneMissileClip):
     SplineInfo: (Pointer, 0x0, 0x0, ISplineInfo)
+    pass
+
+class 0xda30a43(0x7595d615):
+    Conditions: (List2, 0x0, Pointer, 0x7595d615) = []
     pass
 
 class 0xda3ef735():
@@ -7093,6 +7268,9 @@ class 0xe67a27c8(ILogicDriverValueToStringList):
     0x9c5f0056: (U8, 0x0, 0x0, 0x0) = 0
     pass
 
+class 0xe6a0fc71(0x9cab53b2):
+    pass
+
 class 0xe6dcc865(0xb4efd46a):
     Position: (U8, 0x0, 0x0, 0x0) = 0
     Width: (F32, 0x0, 0x0, 0x0) = 1.0
@@ -7169,6 +7347,13 @@ class 0xe92f8b6c(ViewController):
     0xc2e4a761: (File, 0x0, 0x0, 0x0) = "0x0"
     SubTeamsLoadable: (Link, 0x0, 0x0, UiPropertyLoadable) = "0x0"
     0xfff63be6: (File, 0x0, 0x0, 0x0) = "0x0"
+    pass
+
+class 0xe982827c(0xa1d4a337):
+    0x2c51b39c: (Color, 0x0, 0x0, 0x0) = [0,0,0,255]
+    0x546ccf74: (Color, 0x0, 0x0, 0x0) = [0,0,0,255]
+    0x8f31623d: (File, 0x0, 0x0, 0x0) = "0x0"
+    0xacde5e2: (String, 0x0, 0x0, 0x0) = ""
     pass
 
 class 0xe98940e1():
@@ -7320,6 +7505,17 @@ class 0xedd8154():
 class 0xedfd5a0(UiComponent):
     CategoryValue: (Hash, 0x0, 0x0, 0x0) = "0x0"
     CategoryName: (Hash, 0x0, 0x0, 0x0) = "0x0"
+    pass
+
+class 0xee177ff8():
+    0x18307f1f: (F32, 0x0, 0x0, 0x0) = -0.10999999940395355
+    0x22ef35ab: (I32, 0x0, 0x0, 0x0) = 3
+    0x7d8e88d4: (F32, 0x0, 0x0, 0x0) = 30.0
+    0x8204ce90: (F32, 0x0, 0x0, 0x0) = 2.0
+    0x83c8cee0: (F32, 0x0, 0x0, 0x0) = 0.25
+    0x8aece3bc: (Bool, 0x0, 0x0, 0x0) = true
+    0xcca14c2e: (F32, 0x0, 0x0, 0x0) = 25.0
+    0xd541005: (F32, 0x0, 0x0, 0x0) = 1500.0
     pass
 
 class 0xee28fb8d():
@@ -7905,6 +8101,11 @@ class 0xfe897399():
     RunOnce: (Bool, 0x0, 0x0, 0x0) = true
     pass
 
+class 0xfef0b428():
+    BankPaths: (List2, 0x0, String, 0x0) = []
+    0xfc4651c9: (String, 0x0, 0x0, 0x0) = ""
+    pass
+
 class 0xff55db60():
     0x29f5a8d9: (List2, 0x0, Hash, 0x0) = []
     HealthBars: (List2, 0x0, Hash, 0x0) = []
@@ -8424,7 +8625,9 @@ class AnnouncerVoEvents():
     ChampionExecuted: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
     BaronSteal: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
     TowerKill: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
+    0x539594a5: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
     MultiKill: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
+    0x64474c80: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
     BountyStarting: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
     0x6a4fa98c: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
     MinionsSpawn: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
@@ -8437,6 +8640,7 @@ class AnnouncerVoEvents():
     GameEnd: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
     InhibitorKill: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
     ElderDragonSolo: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
+    0x82b0866c: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
     RiftHeraldKill: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
     PlayerReconnect: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
     BaronSolo: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
@@ -8455,6 +8659,7 @@ class AnnouncerVoEvents():
     PlayerDisconnect: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
     0xd0cc4924: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
     BountyEnded: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
+    0xd843863f: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
     RiftHeraldSpawn: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
     FirstBlood: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
     InhibitorRespawn: (Link, 0x0, 0x0, AnnouncerVoEvent) = "0x0"
@@ -8605,7 +8810,7 @@ class AttackableEntityTemplate(GameEntityTemplate):
     Networking: (Embed, 0x0, 0x0, NetworkingGeComponentDef) = {}
     StateMachine: (Pointer, 0x0, 0x0, StateMachineGeComponentDef) = null
     dynamicMaterial: (Embed, 0x0, 0x0, DynamicMaterialGeComponentDef) = {}
-    Character: (Embed, 0x0, 0x0, SkinCharacterGeComponentDef) = {"CharacterRecord":"","Skin":""}
+    Character: (Embed, 0x0, 0x0, SkinCharacterGeComponentDef) = {"0xc7e3b655":[],"CharacterRecord":"","Skin":""}
     Team: (Embed, 0x0, 0x0, TeamGeComponentDef) = {"Team":100,"TeamDefinition":"0x0"}
     Animation: (Embed, 0x0, 0x0, AnimationGeComponentDef) = {}
     Icon: (Embed, 0x0, 0x0, NewIconGeComponentDef) = {"Config":null}
@@ -8615,7 +8820,7 @@ class AttackableEntityTemplate(GameEntityTemplate):
 class AttackableUnit(GameObject):
     pass
 
-class AttackableUnitGeComponent(IUpdatableGeComponent, IGameObjectEvents, GameEntityComponent):
+class AttackableUnitGeComponent(IGameObjectEvents, GameEntityComponent):
     pass
 
 class AttackableUnitGeComponentDef(IGeComponentDef):
@@ -8659,9 +8864,8 @@ class AudioFloatDriver(ILogicFloatDriver):
 
 class AudioGlobalEventManager():
     objectPath: (Hash, 0x0, 0x0, 0x0) = "0x0"
-    AnnouncerQueueConfigs: (Embed, 0x0, 0x0, AudioQueueConfigList) = {"queues":[]}
     0x766af9fc: (Map, U32, Embed, AudioGlobalEventTargetCharacterRecords) = {}
-    AnnouncerVoEvents: (Embed, 0x0, 0x0, AnnouncerVoEvents) = {"0x6a4fa98c":"0x0","0xba9bae76":[],"0xc0a99193":"0x0","0xd0cc4924":"0x0","Aced":"0x0","BaronKill":"0x0","BaronSolo":"0x0","BaronSpawn":"0x0","BaronSteal":"0x0","BountyEnded":"0x0","BountyStarting":"0x0","ChampionExecuted":"0x0","ChampionKill":"0x0","ChampionShutdown":"0x0","DragonKill":"0x0","DragonSolo":"0x0","DragonSteal":"0x0","ElderDragonKill":"0x0","ElderDragonSolo":"0x0","ElderDragonSteal":"0x0","ElderSpawn":"0x0","FirstBlood":"0x0","GameEnd":"0x0","GameStart":"0x0","GrubsKill":"0x0","GrubsSolo":"0x0","GrubsStolen":"0x0","InhibitorKill":"0x0","InhibitorRespawn":"0x0","InhibitorRespawnSoon":"0x0","KillingSpree":"0x0","MinionsSpawn":"0x0","MultiKill":"0x0","PentaKill":"0x0","PlayerDisconnect":"0x0","PlayerReconnect":"0x0","Respawn":"0x0","RiftHeraldKill":"0x0","RiftHeraldSolo":"0x0","RiftHeraldSpawn":"0x0","RiftHeraldSteal":"0x0","TowerKill":"0x0","VoidGatorKill":"0x0","VoidGatorSteal":"0x0"}
+    0x8bac6453: (Map, Hash, Embed, 0x73bfb500) = {}
     GlobalContextualActionData: (List2, 0x0, Hash, 0x0) = []
     pass
 
@@ -8781,6 +8985,7 @@ class AugmentModifier():
     0x4f5d78c9: (String, 0x0, 0x0, 0x0) = ""
     0x55e03df8: (U32, 0x0, 0x0, 0x0) = 0
     0x629a3429: (String, 0x0, 0x0, 0x0) = ""
+    0x68b10a80: (Bool, 0x0, 0x0, 0x0) = true
     0x6fd14d4c: (File, 0x0, 0x0, 0x0) = "0x0"
     0x7139516d: (U32, 0x0, 0x0, 0x0) = 0
     TooltipPriority: (U32, 0x0, 0x0, 0x0) = 0
@@ -8808,15 +9013,15 @@ class AugmentSelectionViewController(ViewController):
     0x56592fa3: (U32, 0x0, 0x0, 0x0) = 2
     TimeoutPreventClicksOnShow: (F32, 0x0, 0x0, 0x0) = 0.0
     0x5e0c072: (Vec4, 0x0, 0x0, 0x0) = [0.0,0.10000000149011612,1.0,0.8999999761581421]
-    0x6da1a863: (Embed, 0x0, 0x0, AugmentTierDisplayData) = {"0x29abd024":false,"0x649a346e":null,"0x7d555132":null,"0x83af5436":"0x0","FlashInVfxSystem":"0x0","HoverVfxSystem":"0x0","IdleVfxSystem":"0x0","LevelDisplayData":{"0x16118b27":"0x0","0x756be398":"0x0","0xc8c5e272":"0x0","0xd6ce8043":"0x0"},"NotPickedVfxSystem":"0x0","PickedVfxSystem":"0x0","RefreshOverlayVfxSystem":"0x0","RefreshVfxSystem":"0x0"}
+    0x6da1a863: (Embed, 0x0, 0x0, AugmentTierDisplayData) = {"0x29abd024":false,"0x649a346e":null,"0x7d555132":null,"0x83af5436":"0x0","0xea8e9f69":"0x0","FlashInVfxSystem":"0x0","HoverVfxSystem":"0x0","IdleVfxSystem":"0x0","LevelDisplayData":{"0x16118b27":"0x0","0x756be398":"0x0","0xc8c5e272":"0x0","0xd6ce8043":"0x0"},"NotPickedVfxSystem":"0x0","PickedVfxSystem":"0x0","RefreshOverlayVfxSystem":"0x0","RefreshVfxSystem":"0x0"}
     0x7c4b972: (F32, 0x0, 0x0, 0x0) = 0.5
     0xb2137310: (Map, U8, Embed, 0x2b261f42) = {}
     0xb53b9fa1: (Pointer, 0x0, 0x0, 0xb53b9fa1) = null
     MaxAugmentSlots: (U8, 0x0, 0x0, 0x0) = 3
-    0xce64b8ab: (Embed, 0x0, 0x0, AugmentTierDisplayData) = {"0x29abd024":false,"0x649a346e":null,"0x7d555132":null,"0x83af5436":"0x0","FlashInVfxSystem":"0x0","HoverVfxSystem":"0x0","IdleVfxSystem":"0x0","LevelDisplayData":{"0x16118b27":"0x0","0x756be398":"0x0","0xc8c5e272":"0x0","0xd6ce8043":"0x0"},"NotPickedVfxSystem":"0x0","PickedVfxSystem":"0x0","RefreshOverlayVfxSystem":"0x0","RefreshVfxSystem":"0x0"}
+    0xce64b8ab: (Embed, 0x0, 0x0, AugmentTierDisplayData) = {"0x29abd024":false,"0x649a346e":null,"0x7d555132":null,"0x83af5436":"0x0","0xea8e9f69":"0x0","FlashInVfxSystem":"0x0","HoverVfxSystem":"0x0","IdleVfxSystem":"0x0","LevelDisplayData":{"0x16118b27":"0x0","0x756be398":"0x0","0xc8c5e272":"0x0","0xd6ce8043":"0x0"},"NotPickedVfxSystem":"0x0","PickedVfxSystem":"0x0","RefreshOverlayVfxSystem":"0x0","RefreshVfxSystem":"0x0"}
     TooltipAnchor: (Hash, 0x0, 0x0, 0x0) = "0x0"
     AugmentSlotData: (Embed, 0x0, 0x0, AugmentSlotData) = {"0x20efe615":"0x0","0x58d3e60":null,"0x608f42dd":"0x0","0x78c28cef":"0x0","0xbaaa806b":"0x0","0xd2b78843":"0x0","0xdb1d31de":{},"AugmentBackgroundVFX":"0x0","AugmentButton":"0x0","AugmentCharacterIcon":"0x0","AugmentCharacterIconFrame":"0x0","AugmentDescription":"0x0","AugmentDisplayTagData":{"0xe18208fe":"0x0","AugmentDisplayTagFrame":"0x0","AugmentDisplayTagRow":"0x0","AugmentDisplayTagSpacer":"0x0","AugmentDisplayTagText":"0x0"},"AugmentFlashInVFX":"0x0","AugmentGroup":"0x0","AugmentGuaranteedElements":"0x0","AugmentHoverVfx":"0x0","AugmentIconFullWidthShroud":"0x0","AugmentIdleVfx":"0x0","AugmentLevelData":null,"AugmentName":"0x0","AugmentNotPickedVfx":"0x0","AugmentPickedVfx":"0x0","AugmentQuestGroup":"0x0","AugmentQuestIconFrame":"0x0","AugmentRefreshOverlayVfx":"0x0","AugmentRefreshVfx":"0x0","AugmentSpellGroup":"0x0","AugmentSpellIcon":"0x0","AugmentSpellIconFrame":"0x0","RerollButtonData":{"0x4e60986a":"0x0","0x8edeaeca":"0x0","0xa5a808dd":"0x0","0xede81c7d":"0x0","RerollButton":"0x0","RerollButtonText":"0x0","RerollButtonTextColor":[0,0,0,255],"RerollButtonTextDisabledColor":[0,0,0,255]}}
-    0xf8d5ccda: (Embed, 0x0, 0x0, AugmentTierDisplayData) = {"0x29abd024":false,"0x649a346e":null,"0x7d555132":null,"0x83af5436":"0x0","FlashInVfxSystem":"0x0","HoverVfxSystem":"0x0","IdleVfxSystem":"0x0","LevelDisplayData":{"0x16118b27":"0x0","0x756be398":"0x0","0xc8c5e272":"0x0","0xd6ce8043":"0x0"},"NotPickedVfxSystem":"0x0","PickedVfxSystem":"0x0","RefreshOverlayVfxSystem":"0x0","RefreshVfxSystem":"0x0"}
+    0xf8d5ccda: (Embed, 0x0, 0x0, AugmentTierDisplayData) = {"0x29abd024":false,"0x649a346e":null,"0x7d555132":null,"0x83af5436":"0x0","0xea8e9f69":"0x0","FlashInVfxSystem":"0x0","HoverVfxSystem":"0x0","IdleVfxSystem":"0x0","LevelDisplayData":{"0x16118b27":"0x0","0x756be398":"0x0","0xc8c5e272":"0x0","0xd6ce8043":"0x0"},"NotPickedVfxSystem":"0x0","PickedVfxSystem":"0x0","RefreshOverlayVfxSystem":"0x0","RefreshVfxSystem":"0x0"}
     pass
 
 class AugmentSet():
@@ -8914,6 +9119,7 @@ class AugmentTierDisplayData():
     RefreshOverlayVfxSystem: (Link, 0x0, 0x0, VfxSystemDefinitionData) = "0x0"
     HoverVfxSystem: (Link, 0x0, 0x0, VfxSystemDefinitionData) = "0x0"
     LevelDisplayData: (Embed, 0x0, 0x0, 0x6685fe5a) = {"0x16118b27":"0x0","0x756be398":"0x0","0xc8c5e272":"0x0","0xd6ce8043":"0x0"}
+    0xea8e9f69: (Link, 0x0, 0x0, VfxSystemDefinitionData) = "0x0"
     pass
 
 class AutoRegionTaggingGeComponent(GameEntityComponent):
@@ -9004,7 +9210,7 @@ class BarracksEntityTemplate(GameEntityTemplate):
     Sequencer: (Embed, 0x0, 0x0, SequencerGeComponentDef) = {}
     pass
 
-class BarracksGeComponent(IUpdatableGeComponent, IGameObjectEvents, GameEntityComponent):
+class BarracksGeComponent(IGameObjectEvents, GameEntityComponent):
     pass
 
 class BarracksGeComponentDef(IGeComponentDef):
@@ -9725,6 +9931,8 @@ class ChampionMusicEventTypeGeneric(ChampionMusicEventTypeConcrete):
     pass
 
 class ChampionMusicEventTypeTeamwide(ChampionMusicEventTypeConcrete):
+    0x17c25966: (String, 0x0, 0x0, 0x0) = ""
+    0x229ba9e8: (Embed, 0x0, 0x0, AudioPriorityBehavior) = {"MaxQueueTimes":null,"TargetQueue":"0x0","disabled":false,"priority":0.5}
     PriorityBehavior: (Embed, 0x0, 0x0, AudioPriorityBehavior) = {"MaxQueueTimes":null,"TargetQueue":"0x0","disabled":false,"priority":0.5}
     TeamSucceededEvent: (String, 0x0, 0x0, 0x0) = ""
     TeamFailedEvent: (String, 0x0, 0x0, 0x0) = ""
@@ -9739,7 +9947,9 @@ class ChampionMusicEvents():
     ChampionExecuted: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
     BaronSteal: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
     TowerKill: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
+    0x539594a5: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
     MultiKill: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
+    0x64474c80: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
     BountyStarting: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
     0x6a4fa98c: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
     MinionsSpawn: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
@@ -9752,6 +9962,7 @@ class ChampionMusicEvents():
     GameEnd: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
     InhibitorKill: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
     ElderDragonSolo: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
+    0x82b0866c: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
     RiftHeraldKill: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
     PlayerReconnect: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
     BaronSolo: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
@@ -9770,6 +9981,7 @@ class ChampionMusicEvents():
     PlayerDisconnect: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
     0xd0cc4924: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
     BountyEnded: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
+    0xd843863f: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
     RiftHeraldSpawn: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
     FirstBlood: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
     InhibitorRespawn: (Link, 0x0, 0x0, ChampionMusicEvent) = "0x0"
@@ -9996,7 +10208,7 @@ class CharacterRecord():
     selfChampSpecificHealthSuffix: (String, 0x0, 0x0, 0x0) = ""
     MovingTowardEnemyActivationAngle: (F32, 0x0, 0x0, 0x0) = 45.0
     mCharacterCalculations: (Map, Hash, Pointer, IGameCalculation) = {}
-    onKillEvent: (U32, 0x0, 0x0, 0x0) = 477
+    onKillEvent: (U32, 0x0, 0x0, 0x0) = 479
     0x3f975e4a: (Bool, 0x0, 0x0, 0x0) = false
     critPerLevel: (F32, 0x0, 0x0, 0x0) = 0.0
     0x43135375: (F32, 0x0, 0x0, 0x0) = -1.0
@@ -10011,7 +10223,7 @@ class CharacterRecord():
     selectionRadius: (F32, 0x0, 0x0, 0x0) = -1.0
     perceptionBoundingBoxSize: (Option, 0x0, Vec3, 0x0) = null
     hoverLineIndicatorWidthMinimap: (F32, 0x0, 0x0, 0x0) = 100.0
-    onKillEventForSpectator: (U32, 0x0, 0x0, 0x0) = 477
+    onKillEventForSpectator: (U32, 0x0, 0x0, 0x0) = 479
     mPreferredPerkStyle: (Link, 0x0, 0x0, PerkStyle) = "0x0"
     RecSpellRankUpInfolist: (Embed, 0x0, 0x0, RecSpellRankUpInfoList) = {"RecSpellRankUpInfos":[{"0x5b968ffb":false,"IsDefaultRecommendation":false,"MapId":0,"ModeNameStringId":"0x0","Position":"0x0","mDefaultPriority":[3,0,1,2],"mEarlyLevelOverrides":[]}]}
     hoverLineIndicatorTargetTextureName: (File, 0x0, 0x0, 0x0) = "0x0"
@@ -10062,7 +10274,7 @@ class CharacterRecord():
     flags: (U32, 0x0, 0x0, 0x0) = 8398080
     globalExpGivenOnDeath: (F32, 0x0, 0x0, 0x0) = 0.0
     mAbilitySlotCC: (List, 0x4, I32, 0x0) = [0,0,0,0]
-    OnKillEventSteal: (U32, 0x0, 0x0, 0x0) = 477
+    OnKillEventSteal: (U32, 0x0, 0x0, 0x0) = 479
     baseStaticHPRegenModifiable: (Embed, 0x0, 0x0, ModifiableFloat) = {"Modifiers":[],"baseValue":1.0}
     healthBarHeight: (F32, 0x0, 0x0, 0x0) = 100.0
     highlightHealthbarIcons: (Bool, 0x0, 0x0, 0x0) = false
@@ -10071,7 +10283,7 @@ class CharacterRecord():
     passiveToolTip: (String, 0x0, 0x0, 0x0) = "Desc"
     areaIndicatorTextureName: (File, 0x0, 0x0, 0x0) = "0x0"
     areaIndicatorTargetDistance: (F32, 0x0, 0x0, 0x0) = 400.0
-    0xb189c89d: (U32, 0x0, 0x0, 0x0) = 477
+    0xb189c89d: (U32, 0x0, 0x0, 0x0) = 479
     healthBarFullParallax: (Bool, 0x0, 0x0, 0x0) = false
     deathTime: (F32, 0x0, 0x0, 0x0) = -1.0
     localGoldSplitWithLastHitter: (Bool, 0x0, 0x0, 0x0) = false
@@ -10114,6 +10326,7 @@ class CharacterRecord():
     characterToolData: (Embed, 0x0, 0x0, CharacterToolData) = {"0xd1df3c3f":"","0xf693457b":"","championId":0,"searchTags":"","searchTagsSecondary":""}
     useRiotRelationships: (Bool, 0x0, 0x0, 0x0) = false
     hoverIndicatorTextureName: (File, 0x0, 0x0, 0x0) = "0x0"
+    0xee9f87d9: (List2, 0x0, Embed, 0xd39db8c4) = []
     passive1IconName: (File, 0x0, 0x0, 0x0) = "0x0"
     recordAsWard: (Bool, 0x0, 0x0, 0x0) = false
     enemyChampSpecificHealthSuffix: (String, 0x0, 0x0, 0x0) = ""
@@ -11692,13 +11905,13 @@ class DetachEntityBlock(GameEntityBlock):
     pass
 
 class DetailedItemSlots():
-    Item6: (Embed, 0x0, 0x0, ItemSlotDetailedUiData) = {"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"}
-    Item4: (Embed, 0x0, 0x0, ItemSlotDetailedUiData) = {"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"}
-    Item5: (Embed, 0x0, 0x0, ItemSlotDetailedUiData) = {"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"}
-    Item2: (Embed, 0x0, 0x0, ItemSlotDetailedUiData) = {"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"}
-    Item3: (Embed, 0x0, 0x0, ItemSlotDetailedUiData) = {"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"}
-    Item0: (Embed, 0x0, 0x0, ItemSlotDetailedUiData) = {"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"}
-    Item1: (Embed, 0x0, 0x0, ItemSlotDetailedUiData) = {"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"}
+    Item6: (Embed, 0x0, 0x0, ItemSlotDetailedUiData) = {"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"}
+    Item4: (Embed, 0x0, 0x0, ItemSlotDetailedUiData) = {"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"}
+    Item5: (Embed, 0x0, 0x0, ItemSlotDetailedUiData) = {"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"}
+    Item2: (Embed, 0x0, 0x0, ItemSlotDetailedUiData) = {"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"}
+    Item3: (Embed, 0x0, 0x0, ItemSlotDetailedUiData) = {"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"}
+    Item0: (Embed, 0x0, 0x0, ItemSlotDetailedUiData) = {"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"}
+    Item1: (Embed, 0x0, 0x0, ItemSlotDetailedUiData) = {"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"}
     pass
 
 class DirectedTrackingElementViewController(ViewController):
@@ -11731,7 +11944,7 @@ class DisplayBasicStatUiData():
 class DisplayStatUiData():
     StatNameTra: (String, 0x0, 0x0, 0x0) = ""
     IsDetailedStat: (Bool, 0x0, 0x0, 0x0) = false
-    statType: (U8, 0x0, 0x0, 0x0) = 42
+    statType: (U8, 0x0, 0x0, 0x0) = 43
     NewStatType: (U8, 0x0, 0x0, 0x0) = 13
     texturePath: (File, 0x0, 0x0, 0x0) = "0x0"
     pass
@@ -12293,7 +12506,7 @@ class EsportsBannerData():
 class EsportsBannerEntityTemplate(GameEntityTemplate):
     CharacterMesh: (Embed, 0x0, 0x0, CharacterMeshGeComponentDef) = {"0xb887f6e9":0.0,"IdleAnimationName":"","PlayIdleAnimation":false}
     banner: (Embed, 0x0, 0x0, EsportsBannerGeComponentDef) = {"banner":"0x0"}
-    Character: (Embed, 0x0, 0x0, SkinCharacterGeComponentDef) = {"CharacterRecord":"","Skin":""}
+    Character: (Embed, 0x0, 0x0, SkinCharacterGeComponentDef) = {"0xc7e3b655":[],"CharacterRecord":"","Skin":""}
     pass
 
 class EsportsBannerGeComponent(IUpdatableGeComponent, GameEntityComponent):
@@ -12616,7 +12829,6 @@ class FadeToExplicitValueBehavior(ITargeterFadeBehavior):
     pass
 
 class FeatureAudioDataProperties():
-    0x1ad40789: (String, 0x0, 0x0, 0x0) = "play_vo_Announcer_Chili_SummonersRift_"
     objectPath: (Hash, 0x0, 0x0, 0x0) = "0x0"
     music: (Embed, 0x0, 0x0, MusicAudioDataProperties) = {"GameQuitEvent":"","GameStartEvent":"","ambientEvent":"","defeatBannerSound":"","defeatMusicID":"","legacyThemeMusicID":"","legacyThemeMusicTransitionID":"","reverbPreset":"","themeMusicID":"","themeMusicTransitionID":"","victoryBannerSound":"","victoryMusicID":""}
     feature: (Hash, 0x0, 0x0, 0x0) = "0x0"
@@ -13252,6 +13464,7 @@ class GameEntitySelectorMapping():
     pass
 
 class GameEntityTemplate(MapPlaceableBase, 0xd738f7c9):
+    0x529778ae: (Bool, 0x0, 0x0, 0x0)
     name: (Hash, 0x0, 0x0, 0x0)
     inheritedTags: (List2, 0x0, Hash, 0x0)
     0xbbe68da1: (Bool, 0x0, 0x0, 0x0)
@@ -13371,6 +13584,7 @@ class GameModeMapData():
     AnnouncementsMapping: (Link, 0x0, 0x0, AnnouncementMap) = "0x0"
     mPerkReplacements: (Embed, 0x0, 0x0, PerkReplacementList) = {"mReplacements":[]}
     mGameModeConstants: (Link, 0x0, 0x0, GameModeConstants) = "0x0"
+    0x48d8c18d: (Link, 0x0, 0x0, 0x48d8c18d) = "0x0"
     itemLists: (List2, 0x0, Link, GameModeItemList) = []
     mMapLocators: (Link, 0x0, 0x0, MapLocatorArray) = "0x0"
     mStatsUiData: (Link, 0x0, 0x0, GlobalStatsUIData) = "0x0"
@@ -15679,6 +15893,7 @@ class ItemData(0x30e9338e, IDataValueSource):
     spellName: (String, 0x0, 0x0, 0x0) = "BaseSpell"
     mRequiredPurchaseIdentities: (List, 0x0, Hash, 0x0) = []
     mFlatAttackRangeMod: (F32, 0x0, 0x0, 0x0) = 0.0
+    0x850a6aad: (F32, 0x0, 0x0, 0x0) = 0.0
     mPercentSpellBlockMod: (F32, 0x0, 0x0, 0x0) = 0.0
     maxStack: (I32, 0x0, 0x0, 0x0) = 0
     mItemDataBuild: (Embed, 0x0, 0x0, ItemDataBuild) = {"itemLinks":[]}
@@ -16345,7 +16560,7 @@ class ListenerConstraintInfo():
     pass
 
 class LiveFeatureToggles():
-    mLoLToggles: (Embed, 0x0, 0x0, LoLFeatureToggles) = {"0x17fb5d01":false,"0x1db16466":false,"0x2094dd6e":false,"0x241e4d84":true,"0x255d65d7":false,"0x2cb137a3":false,"0x2da5d839":false,"0x30ba7188":false,"0x37874f7":false,"0x3c3ecc32":false,"0x3eebe0a":true,"0x46978367":false,"0x488bc114":false,"0x4ed93bd7":false,"0x51601c15":false,"0x5a0599c9":false,"0x5ac78357":false,"0x5adee452":false,"0x5b41032a":false,"0x5e414ebb":false,"0x5e7dec3f":false,"0x60db17b3":false,"0x625c69b3":false,"0x62aaa28f":true,"0x67b280d":false,"0x791348b4":true,"0x79300d79":false,"0x80e296cb":false,"0x86df15e6":true,"0x898c0b97":false,"0x8ce38003":true,"0x8d1b31e9":false,"0x909e7d40":true,"0x96eee674":false,"0x9a0588ef":true,"0x9af01b9b":false,"0x9fbd0dc6":false,"0xaa0fcb5":false,"0xab3d1e78":true,"0xaef3b874":true,"0xb059e275":false,"0xba3537aa":false,"0xbc0ba76a":true,"0xbe70d686":true,"0xc1a41d10":false,"0xc34957b2":false,"0xc7bb87f9":true,"0xda2f1faf":false,"0xda3cd3c8":true,"0xda5b6e04":false,"0xe2213221":true,"0xe314b705":true,"0xe7bdcea6":true,"0xeb6a5659":false,"0xed1d15f0":true,"0xf306863":false,"0xf5d6cca4":false,"AllChatRemoved":false,"AutoItemPurchasingUsesNewRecData":false,"BbNewBlockOnly":true,"DefenseModifierIcons":true,"EnableUnitOrderHandler":false,"FixAccidentalAttackWhileSnared":true,"FixAttackMoveWhileSnared":true,"GetAcquisitionRangeUsesAttackRange":false,"ItemUndo":true,"LiveClientDataApi":true,"OmnivampStat":false,"PathControllerMessageSizeLimit":false,"PhysicalVampStat":false,"PromoController":false,"RegularUpdateClock":false,"SpellsCheckTheirAmmoRequirement":true,"TFTMatchupBanner":false,"TftEventPve":false,"TftLittleLegendEvolution":false,"TftPcItemPanel":false,"TftPcTeamPlanner":false,"TftRegularUpdateClock":false,"TftSocialModeRequestSystem":false,"TftUnrestrictedArenaCamera":false,"TftZoomSkin":false,"UseOverideAttackSpeedForAutoAttackTime":false,"closeOnEndGameAfterDelay":false}
+    mLoLToggles: (Embed, 0x0, 0x0, LoLFeatureToggles) = {"0x17fb5d01":false,"0x1db16466":false,"0x2094dd6e":false,"0x241e4d84":true,"0x255d65d7":false,"0x2cb137a3":false,"0x2da5d839":false,"0x30ba7188":false,"0x37874f7":false,"0x3c3ecc32":false,"0x3eebe0a":true,"0x46978367":false,"0x488bc114":false,"0x4ed93bd7":false,"0x51601c15":false,"0x5a0599c9":false,"0x5ac78357":false,"0x5b41032a":false,"0x5e414ebb":false,"0x5e7dec3f":false,"0x60db17b3":false,"0x625c69b3":false,"0x62aaa28f":true,"0x67b280d":false,"0x791348b4":true,"0x79300d79":false,"0x80e296cb":false,"0x86df15e6":true,"0x898c0b97":false,"0x8ce38003":true,"0x8d1b31e9":false,"0x909e7d40":true,"0x96eee674":false,"0x9a0588ef":true,"0x9af01b9b":false,"0xaa0fcb5":false,"0xab3d1e78":true,"0xaef3b874":true,"0xb059e275":false,"0xba3537aa":false,"0xbc0ba76a":true,"0xbe70d686":true,"0xc1a41d10":false,"0xc34957b2":false,"0xc7bb87f9":true,"0xda2f1faf":false,"0xda3cd3c8":true,"0xda5b6e04":false,"0xe2213221":true,"0xe314b705":true,"0xe7bdcea6":true,"0xeb6a5659":false,"0xed1d15f0":true,"0xf306863":false,"0xf5d6cca4":false,"AllChatRemoved":false,"AutoItemPurchasingUsesNewRecData":false,"DefenseModifierIcons":true,"EnableUnitOrderHandler":false,"FixAccidentalAttackWhileSnared":true,"FixAttackMoveWhileSnared":true,"GetAcquisitionRangeUsesAttackRange":false,"ItemUndo":true,"LiveClientDataApi":true,"OmnivampStat":false,"PathControllerMessageSizeLimit":false,"PhysicalVampStat":false,"PromoController":false,"RegularUpdateClock":false,"SpellsCheckTheirAmmoRequirement":true,"TFTMatchupBanner":false,"TftEventPve":false,"TftLittleLegendEvolution":false,"TftPcItemPanel":false,"TftPcTeamPlanner":false,"TftRegularUpdateClock":false,"TftSocialModeRequestSystem":false,"TftUnrestrictedArenaCamera":false,"TftZoomSkin":false,"UseOverideAttackSpeedForAutoAttackTime":false,"closeOnEndGameAfterDelay":false}
     mGameplayToggles: (Embed, 0x0, 0x0, GameplayFeatureToggles) = {"fowCastRayAccurate":false}
     pass
 
@@ -16380,7 +16595,6 @@ class LoLFeatureToggles():
     TftPcItemPanel: (Bool, 0x0, 0x0, 0x0) = false
     0x5a0599c9: (Bool, 0x0, 0x0, 0x0) = false
     0x5ac78357: (Bool, 0x0, 0x0, 0x0) = false
-    0x5adee452: (Bool, 0x0, 0x0, 0x0) = false
     0x5b41032a: (Bool, 0x0, 0x0, 0x0) = false
     0x5e414ebb: (Bool, 0x0, 0x0, 0x0) = false
     0x5e7dec3f: (Bool, 0x0, 0x0, 0x0) = false
@@ -16404,8 +16618,6 @@ class LoLFeatureToggles():
     0x9a0588ef: (Bool, 0x0, 0x0, 0x0) = true
     0x9af01b9b: (Bool, 0x0, 0x0, 0x0) = false
     OmnivampStat: (Bool, 0x0, 0x0, 0x0) = false
-    0x9fbd0dc6: (Bool, 0x0, 0x0, 0x0) = false
-    BbNewBlockOnly: (Bool, 0x0, 0x0, 0x0) = true
     0xaa0fcb5: (Bool, 0x0, 0x0, 0x0) = false
     0xab3d1e78: (Bool, 0x0, 0x0, 0x0) = true
     0xaef3b874: (Bool, 0x0, 0x0, 0x0) = true
@@ -17789,9 +18001,10 @@ class MapLaneComponent(MapComponent):
     pass
 
 class MapLightRegions(MapGraphicsFeature):
+    0x58d83798: (List2, 0x0, Embed, 0x3aa7d285) = []
     TextureWidth: (U16, 0x0, 0x0, 0x0) = 1024
     DefaultRenderData: (Embed, 0x0, 0x0, 0x3069f601) = {"CharacterProbe":"0x0","CharacterProbeIndex":0,"CharacterSunLightColor":[1.0,1.0,1.0],"CharacterSunLightDirection":[0.0,0.0,0.0],"DepthFogColor":[0.03519999980926514,0.125,0.3050000071525574],"DepthFogEnd":3300.0,"DepthFogMaxIntensity":0.25,"DepthFogStart":2075.0,"HeightFogColor":[0.4050000011920929,0.843999981880188,0.9380000233650208],"HeightFogEnd":-6500.0,"HeightFogMaxIntensity":0.05000000074505806,"HeightFogStart":-400.0,"Padding":0.0,"Probe":"0x0","ProbeIndex":0,"ReflectionSkyTint":[1.0,1.0,1.0],"RimLightColor":[1.0,1.0,1.0],"SunLightColor":[1.0,1.0,1.0],"priority":0}
-    RimLightProperties: (Embed, 0x0, 0x0, RimLightMapProperties) = {"Contrast":0.5,"Enabled":false,"SunLightBlendWeight":0.0,"SunShadowBlendWeight":1.0,"rotation":[90.0,0.0,0.0]}
+    RimLightProperties: (Embed, 0x0, 0x0, RimLightMapProperties) = {"0x93258fb8":true,"Contrast":0.5,"Enabled":false,"SunLightBlendWeight":0.0,"SunShadowBlendWeight":1.0,"rotation":[90.0,0.0,0.0]}
     TextureHeight: (U16, 0x0, 0x0, 0x0) = 1024
     TextureRenderDataList: (List2, 0x0, Embed, LightRegionTextureData) = []
     pass
@@ -17875,6 +18088,7 @@ class MapMotionPath(MapPlaceable):
     pass
 
 class MapNavGrid(MapComponent):
+    0x1a11ce9: (F32, 0x0, 0x0, 0x0) = 75.0
     RegionBoundaryConfig: (Embed, 0x0, 0x0, RegionBoundaryConfig) = {"0x240ebb1b":3,"0xb9ace82c":0.75,"CellHitThreshold":0.4000000059604645}
     0x34ffd0bd: (Bool, 0x0, 0x0, 0x0) = false
     0x3fbad3b9: (Bool, 0x0, 0x0, 0x0) = false
@@ -18725,7 +18939,7 @@ class ModifierAdd(INumericModifier):
 
 class ModifierAddedCalculationPart():
     Parts: (List, 0x0, Pointer, IGameCalculationPart) = []
-    RequiredStat: (U8, 0x0, 0x0, 0x0) = 42
+    RequiredStat: (U8, 0x0, 0x0, 0x0) = 43
     RequiredStatFormula: (U8, 0x0, 0x0, 0x0) = 0
     pass
 
@@ -18847,13 +19061,15 @@ class MusicAudioDataProperties():
 
 class MusicProfile(IGameModeConfig):
     objectPath: (Hash, 0x0, 0x0, 0x0) = "0x0"
-    ChampionMusicEvents: (Embed, 0x0, 0x0, ChampionMusicEvents) = {"0x6a4fa98c":"0x0","0xba9bae76":[],"0xc0a99193":"0x0","0xd0cc4924":"0x0","Aced":"0x0","BaronKill":"0x0","BaronSolo":"0x0","BaronSpawn":"0x0","BaronSteal":"0x0","BountyEnded":"0x0","BountyStarting":"0x0","ChampionExecuted":"0x0","ChampionKill":"0x0","ChampionShutdown":"0x0","DragonKill":"0x0","DragonSolo":"0x0","DragonSteal":"0x0","ElderDragonKill":"0x0","ElderDragonSolo":"0x0","ElderDragonSteal":"0x0","ElderSpawn":"0x0","FirstBlood":"0x0","GameEnd":"0x0","GameStart":"0x0","GrubsKill":"0x0","GrubsSolo":"0x0","GrubsStolen":"0x0","InhibitorKill":"0x0","InhibitorRespawn":"0x0","InhibitorRespawnSoon":"0x0","KillingSpree":"0x0","MinionsSpawn":"0x0","MultiKill":"0x0","PentaKill":"0x0","PlayerDisconnect":"0x0","PlayerReconnect":"0x0","Respawn":"0x0","RiftHeraldKill":"0x0","RiftHeraldSolo":"0x0","RiftHeraldSpawn":"0x0","RiftHeraldSteal":"0x0","TowerKill":"0x0","VoidGatorKill":"0x0","VoidGatorSteal":"0x0"}
+    ChampionMusicEvents: (Embed, 0x0, 0x0, ChampionMusicEvents) = {"0x539594a5":"0x0","0x64474c80":"0x0","0x6a4fa98c":"0x0","0x82b0866c":"0x0","0xba9bae76":[],"0xc0a99193":"0x0","0xd0cc4924":"0x0","0xd843863f":"0x0","Aced":"0x0","BaronKill":"0x0","BaronSolo":"0x0","BaronSpawn":"0x0","BaronSteal":"0x0","BountyEnded":"0x0","BountyStarting":"0x0","ChampionExecuted":"0x0","ChampionKill":"0x0","ChampionShutdown":"0x0","DragonKill":"0x0","DragonSolo":"0x0","DragonSteal":"0x0","ElderDragonKill":"0x0","ElderDragonSolo":"0x0","ElderDragonSteal":"0x0","ElderSpawn":"0x0","FirstBlood":"0x0","GameEnd":"0x0","GameStart":"0x0","GrubsKill":"0x0","GrubsSolo":"0x0","GrubsStolen":"0x0","InhibitorKill":"0x0","InhibitorRespawn":"0x0","InhibitorRespawnSoon":"0x0","KillingSpree":"0x0","MinionsSpawn":"0x0","MultiKill":"0x0","PentaKill":"0x0","PlayerDisconnect":"0x0","PlayerReconnect":"0x0","Respawn":"0x0","RiftHeraldKill":"0x0","RiftHeraldSolo":"0x0","RiftHeraldSpawn":"0x0","RiftHeraldSteal":"0x0","TowerKill":"0x0","VoidGatorKill":"0x0","VoidGatorSteal":"0x0"}
+    0x31b446ec: (Link, 0x0, 0x0, 0xfef0b428) = "0x0"
     0x4249f0a2: (Embed, 0x0, 0x0, AudioPriorityBehavior) = {"MaxQueueTimes":null,"TargetQueue":"0x0","disabled":false,"priority":0.5}
     MusicQueueConfigs: (Embed, 0x0, 0x0, AudioQueueConfigList) = {"queues":[]}
     0x93c1d30: (String, 0x0, 0x0, 0x0) = ""
     0xb01bdea6: (F32, 0x0, 0x0, 0x0) = 0.0
-    ThemeMusicEvents: (Embed, 0x0, 0x0, ThemeMusicEvents) = {"0x6a4fa98c":"0x0","0xba9bae76":[],"0xc0a99193":"0x0","0xd0cc4924":"0x0","Aced":"0x0","BaronKill":"0x0","BaronSolo":"0x0","BaronSpawn":"0x0","BaronSteal":"0x0","BountyEnded":"0x0","BountyStarting":"0x0","ChampionExecuted":"0x0","ChampionKill":"0x0","ChampionShutdown":"0x0","DragonKill":"0x0","DragonSolo":"0x0","DragonSteal":"0x0","ElderDragonKill":"0x0","ElderDragonSolo":"0x0","ElderDragonSteal":"0x0","ElderSpawn":"0x0","FirstBlood":"0x0","GameEnd":"0x0","GameStart":"0x0","GrubsKill":"0x0","GrubsSolo":"0x0","GrubsStolen":"0x0","InhibitorKill":"0x0","InhibitorRespawn":"0x0","InhibitorRespawnSoon":"0x0","KillingSpree":"0x0","MinionsSpawn":"0x0","MultiKill":"0x0","PentaKill":"0x0","PlayerDisconnect":"0x0","PlayerReconnect":"0x0","Respawn":"0x0","RiftHeraldKill":"0x0","RiftHeraldSolo":"0x0","RiftHeraldSpawn":"0x0","RiftHeraldSteal":"0x0","TowerKill":"0x0","VoidGatorKill":"0x0","VoidGatorSteal":"0x0"}
+    ThemeMusicEvents: (Embed, 0x0, 0x0, ThemeMusicEvents) = {"0x539594a5":"0x0","0x64474c80":"0x0","0x6a4fa98c":"0x0","0x82b0866c":"0x0","0xba9bae76":[],"0xc0a99193":"0x0","0xd0cc4924":"0x0","0xd843863f":"0x0","Aced":"0x0","BaronKill":"0x0","BaronSolo":"0x0","BaronSpawn":"0x0","BaronSteal":"0x0","BountyEnded":"0x0","BountyStarting":"0x0","ChampionExecuted":"0x0","ChampionKill":"0x0","ChampionShutdown":"0x0","DragonKill":"0x0","DragonSolo":"0x0","DragonSteal":"0x0","ElderDragonKill":"0x0","ElderDragonSolo":"0x0","ElderDragonSteal":"0x0","ElderSpawn":"0x0","FirstBlood":"0x0","GameEnd":"0x0","GameStart":"0x0","GrubsKill":"0x0","GrubsSolo":"0x0","GrubsStolen":"0x0","InhibitorKill":"0x0","InhibitorRespawn":"0x0","InhibitorRespawnSoon":"0x0","KillingSpree":"0x0","MinionsSpawn":"0x0","MultiKill":"0x0","PentaKill":"0x0","PlayerDisconnect":"0x0","PlayerReconnect":"0x0","Respawn":"0x0","RiftHeraldKill":"0x0","RiftHeraldSolo":"0x0","RiftHeraldSpawn":"0x0","RiftHeraldSteal":"0x0","TowerKill":"0x0","VoidGatorKill":"0x0","VoidGatorSteal":"0x0"}
     0xdea83ccf: (Bool, 0x0, 0x0, 0x0) = false
+    0xfef0b428: (Pointer, 0x0, 0x0, 0xfef0b428) = null
     pass
 
 class MutatorMapVisibilityController(IMapVisibilityController):
@@ -19059,7 +19275,7 @@ class NeutralCampEntityTemplate(GameEntityTemplate):
     Sequencer: (Embed, 0x0, 0x0, SequencerGeComponentDef) = {}
     pass
 
-class NeutralCampGeComponent(IUpdatableGeComponent, IGameObjectEvents, GameEntityComponent, 0x49b45024):
+class NeutralCampGeComponent(IGameObjectEvents, GameEntityComponent, 0x49b45024):
     pass
 
 class NeutralCampGeComponentDef(IGeComponentDef):
@@ -20407,7 +20623,7 @@ class PlayerInventoryViewController(ViewController):
     FlippedMinimapOverride: (Link, 0x0, 0x0, UiPropertyOverrideLoadable) = "0x0"
     ShopButton: (Embed, 0x0, 0x0, HudShopButton) = {"0x34a1434b":"0x0","0x40aa9d58":0,"0x7dffe581":"0x0","AutobuildButton":"0x0","AutobuildHotKey":"0x0","AutobuildIcon":"0x0","AutobuildPotentialFX":"0x0","InactiveIcon":"0x0","ShopButton":"0x0","TextLink":"0x0"}
     0x5d9c5949: (Pointer, 0x0, 0x0, RoleBoundItemSlotDetailedUiData) = null
-    ItemSlotUiData: (List, 0x8, Embed, ItemSlotDetailedUiData) = [{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"}]
+    ItemSlotUiData: (List, 0x8, Embed, ItemSlotDetailedUiData) = [{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"}]
     pass
 
 class PlayerMuteViewController(ViewController):
@@ -21367,6 +21583,7 @@ class RimLightMapProperties():
     Contrast: (F32, 0x0, 0x0, 0x0) = 0.5
     Enabled: (Bool, 0x0, 0x0, 0x0) = false
     SunShadowBlendWeight: (F32, 0x0, 0x0, 0x0) = 1.0
+    0x93258fb8: (Bool, 0x0, 0x0, 0x0) = true
     SunLightBlendWeight: (F32, 0x0, 0x0, 0x0) = 0.0
     pass
 
@@ -21483,7 +21700,7 @@ class ScoreLineBaseUiData():
 class ScoreLineCherryUiData():
     UnitLevel: (Embed, 0x0, 0x0, UnitLevelUiData) = {"LevelText":"0x0"}
     OpenMuteModalButton: (Hash, 0x0, 0x0, 0x0) = "0x0"
-    ItemSlots: (Embed, 0x0, 0x0, DetailedItemSlots) = {"Item0":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item1":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item2":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item3":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item4":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item5":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item6":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"}}
+    ItemSlots: (Embed, 0x0, 0x0, DetailedItemSlots) = {"Item0":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item1":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item2":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item3":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item4":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item5":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item6":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"}}
     Scene: (Hash, 0x0, 0x0, 0x0) = "0x0"
     Portrait: (Embed, 0x0, 0x0, CherryUiPlayerPortraitData) = {"Frame":"0x0","PortraitIcon":"0x0","PortraitUv":[0.0,0.0,1.0,1.0]}
     AugmentSlots: (Embed, 0x0, 0x0, 0xfc331f53) = {"0x25c9d993":null,"AugmentLayout":"0x0","AugmentSlotData":{"0x2023e0aa":"0x0","0x71aaad67":null,"0x7ee47949":"","0xec5ca4c4":"0x0","AugmentGridItem":"0x0","Backdrop":"0x0","HitArea":"0x0","Icon":"0x0","PenetrationRecently":"0x0","PrismaticBorder":"0x0","SelectionAvailable":"0x0"}}
@@ -21509,14 +21726,14 @@ class ScoreLineSpellSlots():
     pass
 
 class ScoreLineSrSpectatorUiData(ScoreLineBaseUiData):
-    ItemSlots: (Embed, 0x0, 0x0, DetailedItemSlots) = {"Item0":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item1":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item2":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item3":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item4":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item5":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item6":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"}}
+    ItemSlots: (Embed, 0x0, 0x0, DetailedItemSlots) = {"Item0":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item1":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item2":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item3":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item4":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item5":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item6":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"}}
     ChampionGold: (Embed, 0x0, 0x0, ChampionGoldUiData) = {"ChampionGoldText":"0x0"}
     pass
 
 class ScoreLineSrUiData(ScoreLineBaseUiData):
     UnitLevel: (Embed, 0x0, 0x0, UnitLevelUiData) = {"LevelText":"0x0"}
     OpenMuteModalButton: (Hash, 0x0, 0x0, 0x0) = "0x0"
-    ItemSlots: (Embed, 0x0, 0x0, SimpleItemSlots) = {"Item0":{"0x7b2ad5af":"0x0","Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"},"Item1":{"0x7b2ad5af":"0x0","Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"},"Item2":{"0x7b2ad5af":"0x0","Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"},"Item3":{"0x7b2ad5af":"0x0","Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"},"Item4":{"0x7b2ad5af":"0x0","Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"},"Item5":{"0x7b2ad5af":"0x0","Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"},"Item6":{"0x7b2ad5af":"0x0","Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"}}
+    ItemSlots: (Embed, 0x0, 0x0, SimpleItemSlots) = {"Item0":{"0x7b2ad5af":"0x0","0xfaa6a9b0":false,"Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"},"Item1":{"0x7b2ad5af":"0x0","0xfaa6a9b0":false,"Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"},"Item2":{"0x7b2ad5af":"0x0","0xfaa6a9b0":false,"Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"},"Item3":{"0x7b2ad5af":"0x0","0xfaa6a9b0":false,"Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"},"Item4":{"0x7b2ad5af":"0x0","0xfaa6a9b0":false,"Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"},"Item5":{"0x7b2ad5af":"0x0","0xfaa6a9b0":false,"Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"},"Item6":{"0x7b2ad5af":"0x0","0xfaa6a9b0":false,"Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"}}
     AugmentSlots: (Pointer, 0x0, 0x0, 0xfc331f53) = null
     RoleBoundQuestIconData: (Pointer, 0x0, 0x0, 0xf03c301d) = null
     OpenReportModalButton: (Hash, 0x0, 0x0, 0x0) = "0x0"
@@ -22656,14 +22873,14 @@ class ShopEntity(LolGameEntity):
 
 class ShopEntityTemplate(GameEntityTemplate):
     Networking: (Embed, 0x0, 0x0, NetworkingGeComponentDef) = {}
-    Character: (Embed, 0x0, 0x0, SkinCharacterGeComponentDef) = {"CharacterRecord":"","Skin":""}
+    Character: (Embed, 0x0, 0x0, SkinCharacterGeComponentDef) = {"0xc7e3b655":[],"CharacterRecord":"","Skin":""}
     Team: (Embed, 0x0, 0x0, TeamGeComponentDef) = {"Team":100,"TeamDefinition":"0x0"}
     Shop: (Embed, 0x0, 0x0, ShopGeComponentDef) = {"0x651de225":0.0,"0xcf0f5b55":false,"0xd1318f26":0.0,"0xf908963":[0.0,0.0,0.0],"0xfe060fba":false}
     Icon: (Embed, 0x0, 0x0, NewIconGeComponentDef) = {"Config":null}
     Sequencer: (Embed, 0x0, 0x0, SequencerGeComponentDef) = {}
     pass
 
-class ShopGeComponent(IUpdatableGeComponent, IGameObjectEvents, GameEntityComponent):
+class ShopGeComponent(IGameObjectEvents, GameEntityComponent):
     pass
 
 class ShopGeComponentDef(IGeComponentDef):
@@ -22699,13 +22916,13 @@ class SiblingStatCoefficientBySubPart(IGameCalculationPart):
     pass
 
 class SimpleItemSlots():
-    Item6: (Embed, 0x0, 0x0, ItemSlotSimpleUiData) = {"0x7b2ad5af":"0x0","Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"}
-    Item4: (Embed, 0x0, 0x0, ItemSlotSimpleUiData) = {"0x7b2ad5af":"0x0","Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"}
-    Item5: (Embed, 0x0, 0x0, ItemSlotSimpleUiData) = {"0x7b2ad5af":"0x0","Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"}
-    Item2: (Embed, 0x0, 0x0, ItemSlotSimpleUiData) = {"0x7b2ad5af":"0x0","Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"}
-    Item3: (Embed, 0x0, 0x0, ItemSlotSimpleUiData) = {"0x7b2ad5af":"0x0","Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"}
-    Item0: (Embed, 0x0, 0x0, ItemSlotSimpleUiData) = {"0x7b2ad5af":"0x0","Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"}
-    Item1: (Embed, 0x0, 0x0, ItemSlotSimpleUiData) = {"0x7b2ad5af":"0x0","Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"}
+    Item6: (Embed, 0x0, 0x0, ItemSlotSimpleUiData) = {"0x7b2ad5af":"0x0","0xfaa6a9b0":false,"Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"}
+    Item4: (Embed, 0x0, 0x0, ItemSlotSimpleUiData) = {"0x7b2ad5af":"0x0","0xfaa6a9b0":false,"Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"}
+    Item5: (Embed, 0x0, 0x0, ItemSlotSimpleUiData) = {"0x7b2ad5af":"0x0","0xfaa6a9b0":false,"Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"}
+    Item2: (Embed, 0x0, 0x0, ItemSlotSimpleUiData) = {"0x7b2ad5af":"0x0","0xfaa6a9b0":false,"Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"}
+    Item3: (Embed, 0x0, 0x0, ItemSlotSimpleUiData) = {"0x7b2ad5af":"0x0","0xfaa6a9b0":false,"Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"}
+    Item0: (Embed, 0x0, 0x0, ItemSlotSimpleUiData) = {"0x7b2ad5af":"0x0","0xfaa6a9b0":false,"Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"}
+    Item1: (Embed, 0x0, 0x0, ItemSlotSimpleUiData) = {"0x7b2ad5af":"0x0","0xfaa6a9b0":false,"Backdrop":"0x0","BorderDefault":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","Icon":"0x0","StackText":"0x0"}
     pass
 
 class SimpleOutro(VfxLifetimeStateBehavior):
@@ -22752,6 +22969,7 @@ class SkinAnimationProperties():
     pass
 
 class SkinAudioProperties():
+    0x34e10f30: (I32, 0x0, 0x0, 0x0) = 0
     PlaysVo: (Bool, 0x0, 0x0, 0x0) = true
     tagEventList: (List, 0x0, String, 0x0) = []
     bankUnits: (List2, 0x0, Embed, BankUnit) = []
@@ -22799,7 +23017,7 @@ class SkinCharacterDataProperties():
     PersistentEffectConditions: (List2, 0x0, Pointer, PersistentEffectConditionData) = []
     iconAvatar: (File, 0x0, 0x0, 0x0) = "0x0"
     uncensoredIconCircles: (Map, Hash, File, 0x0) = {}
-    skinAudioProperties: (Embed, 0x0, 0x0, SkinAudioProperties) = {"PlaysVo":true,"bankUnits":[],"tagEventList":[]}
+    skinAudioProperties: (Embed, 0x0, 0x0, SkinAudioProperties) = {"0x34e10f30":0,"PlaysVo":true,"bankUnits":[],"tagEventList":[]}
     metaDataTags: (String, 0x0, 0x0, 0x0) = ""
     loadscreen: (Embed, 0x0, 0x0, CensoredImage) = {"UncensoredImages":{},"image":"0x0"}
     0x9cf5d363: (String, 0x0, 0x0, 0x0) = ""
@@ -22840,6 +23058,7 @@ class SkinCharacterGeComponent(GameEntityComponent):
 class SkinCharacterGeComponentDef(IGeComponentDef):
     CharacterRecord: (String, 0x0, 0x0, 0x0) = ""
     Skin: (String, 0x0, 0x0, 0x0) = ""
+    0xc7e3b655: (List2, 0x0, Embed, 0xa38b32a3) = []
     pass
 
 class SkinCharacterMetaDataProperties():
@@ -23359,9 +23578,9 @@ class SpellModifier():
     mCalculationModificationPriority: (U32, 0x0, 0x0, 0x0) = 0
     mModifierID: (Hash, 0x0, 0x0, 0x0) = "0x0"
     DescriptionAppendPriority: (U32, 0x0, 0x0, 0x0) = 0
-    mSpellDoesNotIncludeStatScaling: (U8, 0x0, 0x0, 0x0) = 42
+    mSpellDoesNotIncludeStatScaling: (U8, 0x0, 0x0, 0x0) = 43
     DescriptionAppendTra: (String, 0x0, 0x0, 0x0) = ""
-    mSpellIncludesStatScaling: (U8, 0x0, 0x0, 0x0) = 42
+    mSpellIncludesStatScaling: (U8, 0x0, 0x0, 0x0) = 43
     AddedCalculationParts: (List, 0x0, Embed, ModifierAddedCalculationPart) = []
     PickDescriptionAppendTra: (String, 0x0, 0x0, 0x0) = ""
     pass
@@ -23630,14 +23849,14 @@ class StatStoneData(BaseLoadoutData):
     EpicStatStone: (Bool, 0x0, 0x0, 0x0) = false
     stoneName: (String, 0x0, 0x0, 0x0) = ""
     TriggeredFromScript: (Bool, 0x0, 0x0, 0x0) = false
-    EventsToTrack: (List, 0x0, Embed, StatStoneEventToTrack) = [{"EventToTrack":477,"StatFilters":[]}]
+    EventsToTrack: (List, 0x0, Embed, StatStoneEventToTrack) = [{"EventToTrack":479,"StatFilters":[]}]
     DataCollectionOnly: (Bool, 0x0, 0x0, 0x0) = false
     category: (Link, 0x0, 0x0, StatStoneCategory) = "0x0"
     MilestoneForHalfLitImage: (U32, 0x0, 0x0, 0x0) = 3
     pass
 
 class StatStoneEventToTrack():
-    EventToTrack: (U32, 0x0, 0x0, 0x0) = 477
+    EventToTrack: (U32, 0x0, 0x0, 0x0) = 479
     StatFilters: (List, 0x0, Pointer, IStatStoneLogicDriver) = []
     pass
 
@@ -23815,10 +24034,7 @@ class StaticMaterialShaderSamplerDef():
     pass
 
 class StaticMaterialSharedTextureDef():
-    filterMip: (U32, 0x0, 0x0, 0x0) = 0
-    Address: (U32, 0x0, 0x0, 0x0) = 0
     SharedTextureName: (String, 0x0, 0x0, 0x0) = ""
-    Filter: (U32, 0x0, 0x0, 0x0) = 1
     texturePath: (File, 0x0, 0x0, 0x0) = "0x0"
     pass
 
@@ -24246,7 +24462,7 @@ class SuperwardEntityTemplate(GameEntityTemplate):
     AttackableUnit: (Embed, 0x0, 0x0, AttackableUnitGeComponentDef) = {"0x397fe037":false,"0x4b31cd83":false,"0xaa0ee4f5":false,"0xafc7dac6":true,"0xcf9b9ca4":{},"0xf1d3a034":false,"AiScriptOverride":"","BotDifficulty":0,"LaneDefinition":null,"type":3}
     Networking: (Embed, 0x0, 0x0, NetworkingGeComponentDef) = {}
     Superward: (Embed, 0x0, 0x0, SuperwardGeComponentDef) = {"0x724108b0":0.0,"0xe8f75502":"0x0","VfxSystem":"0x0","visionRegion":"0x0"}
-    Character: (Embed, 0x0, 0x0, SkinCharacterGeComponentDef) = {"CharacterRecord":"","Skin":""}
+    Character: (Embed, 0x0, 0x0, SkinCharacterGeComponentDef) = {"0xc7e3b655":[],"CharacterRecord":"","Skin":""}
     Team: (Embed, 0x0, 0x0, TeamGeComponentDef) = {"Team":100,"TeamDefinition":"0x0"}
     Sequencer: (Embed, 0x0, 0x0, SequencerGeComponentDef) = {}
     pass
@@ -25394,7 +25610,7 @@ class TeamSpawnPointEntityTemplate(GameEntityTemplate):
     TeamSpawnPoint: (Embed, 0x0, 0x0, TeamSpawnPointGeComponentDef) = {"0x46551578":false,"HealthRegenPercent":0.019999999552965164,"HpMaxPenaltyRegenPercent":0.07999999821186066,"ManaRegenPercent":0.019999999552965164,"RegenAreaRadius":800.0,"RegenTickInterval":0.25}
     pass
 
-class TeamSpawnPointGeComponent(IUpdatableGeComponent, IGameObjectEvents, GameEntityComponent):
+class TeamSpawnPointGeComponent(IGameObjectEvents, GameEntityComponent):
     pass
 
 class TeamSpawnPointGeComponentDef(IGeComponentDef):
@@ -28194,6 +28410,8 @@ class ThemeMusicEventTypeGeneric(ThemeMusicEventTypeConcrete):
     pass
 
 class ThemeMusicEventTypeTeamwide(ThemeMusicEventTypeConcrete):
+    0x17c25966: (String, 0x0, 0x0, 0x0) = ""
+    0x229ba9e8: (Embed, 0x0, 0x0, AudioPriorityBehavior) = {"MaxQueueTimes":null,"TargetQueue":"0x0","disabled":false,"priority":0.5}
     PriorityBehavior: (Embed, 0x0, 0x0, AudioPriorityBehavior) = {"MaxQueueTimes":null,"TargetQueue":"0x0","disabled":false,"priority":0.5}
     TeamSucceededEvent: (String, 0x0, 0x0, 0x0) = ""
     TeamFailedEvent: (String, 0x0, 0x0, 0x0) = ""
@@ -28208,7 +28426,9 @@ class ThemeMusicEvents():
     ChampionExecuted: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
     BaronSteal: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
     TowerKill: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
+    0x539594a5: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
     MultiKill: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
+    0x64474c80: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
     BountyStarting: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
     0x6a4fa98c: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
     MinionsSpawn: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
@@ -28221,6 +28441,7 @@ class ThemeMusicEvents():
     GameEnd: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
     InhibitorKill: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
     ElderDragonSolo: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
+    0x82b0866c: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
     RiftHeraldKill: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
     PlayerReconnect: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
     BaronSolo: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
@@ -28239,6 +28460,7 @@ class ThemeMusicEvents():
     PlayerDisconnect: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
     0xd0cc4924: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
     BountyEnded: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
+    0xd843863f: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
     RiftHeraldSpawn: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
     FirstBlood: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
     InhibitorRespawn: (Link, 0x0, 0x0, ThemeMusicEvent) = "0x0"
@@ -28651,6 +28873,7 @@ class UiComboBoxSoundEvents():
 
 class UiComponent(UiPropertyLoadable):
     ViewModel: (Hash, 0x0, 0x0, 0x0) = "0x0"
+    0x6fa32594: (List2, 0x0, Pointer, 0x1f963691) = []
     VariableDefaults: (Map, Hash, Pointer, IUiVariable) = {}
     name: (String, 0x0, 0x0, 0x0) = ""
     BindingInstances: (List2, 0x0, Pointer, 0x41bb3fd7) = []
@@ -28699,6 +28922,7 @@ class UiElementComponentInstanceData(0x857c08ad):
     ComponentTemplate: (Link, 0x0, 0x0, UiComponent) = "0x0"
     0xa9f110a: (Map, Hash, Pointer, IUiVariable) = {}
     0xe6ae604d: (Bool, 0x0, 0x0, 0x0) = false
+    0xfdd42ddb: (Bool, 0x0, 0x0, 0x0) = false
     pass
 
 class UiElementData(UiElementIData):
@@ -29093,7 +29317,7 @@ class UiElementTextData(UiElementData):
     pass
 
 class UiExpandableUnitStatsData():
-    ItemSlots: (Embed, 0x0, 0x0, DetailedItemSlots) = {"Item0":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item1":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item2":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item3":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item4":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item5":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item6":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"}}
+    ItemSlots: (Embed, 0x0, 0x0, DetailedItemSlots) = {"Item0":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item1":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item2":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item3":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item4":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item5":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"},"Item6":{"0x42522ee4":{},"0x5b00b702":"0x0","0x7b2ad5af":"0x0","0xd56f4129":"0x0","0xeb5cae8f":"0x0","0xfaa6a9b0":false,"AmmoFx":"0x0","Backdrop":"0x0","BorderDefault":"0x0","BorderDisabled":"0x0","BorderEnabled":"0x0","BorderSelected":"0x0","CompleteFx":"0x0","CooldownEffects":{"CooldownCompleteEffect":"0x0","CooldownJumpEffect":"0x0","CooldownText":"0x0","RadialEffect":"0x0"},"HitArea":"0x0","HotkeyText":"0x0","Icon":"0x0","MajorActive":"0x0","NewItemFx":"0x0","OverlayDisabled":"0x0","OverlayHover":"0x0","OverlayLoc":"0x0","OverlayOom":"0x0","StackText":"0x0","StateBorderFX":"0x0","TimerFX":"0x0","ToggleFx":"0x0"}}
     ExpandedRegion: (Hash, 0x0, 0x0, 0x0) = "0x0"
     TeamFrameRegion: (Hash, 0x0, 0x0, 0x0) = "0x0"
     Group: (Hash, 0x0, 0x0, 0x0) = "0x0"
@@ -30047,6 +30271,7 @@ class VfxBeamEffectorComponentData(VfxEffectorComponentData):
     0x911f1910: (Embed, 0x0, 0x0, VfxFloatDynamicProperty) = {"Float":{}}
     0x94647443: (Embed, 0x0, 0x0, VfxFloatDynamicProperty) = {"Float":{}}
     Width: (Embed, 0x0, 0x0, VfxFloatDynamicProperty) = {"Float":{}}
+    0xab5f842d: (Embed, 0x0, 0x0, VfxFloatDynamicProperty) = {"Float":null}
     pass
 
 class VfxBeamEffectorComponentRuntime(VfxEffectorComponentRuntime):
@@ -30717,7 +30942,7 @@ class VfxFloatTimeDriver(IVfxFloatDriver):
     Time: (U8, 0x0, 0x0, 0x0) = 7
     pass
 
-class VfxGeComponent(IUpdatableGeComponent, IGameObjectEvents, GameEntityComponent):
+class VfxGeComponent(IGameObjectEvents, GameEntityComponent):
     pass
 
 class VfxGeComponentDef(IGeComponentDef):
@@ -30905,6 +31130,7 @@ class VfxLifetimeStateBehavior():
     pass
 
 class VfxLightComponent(VfxComponentBase):
+    intensityScale: (Embed, 0x0, 0x0, VfxFloatDynamicProperty) = {"Float":{}}
     type: (U8, 0x0, 0x0, 0x0) = 1
     lightColor: (Embed, 0x0, 0x0, VfxVector4DynamicProperty) = {"Vector4":{}}
     UseFirstParticlePosition: (Bool, 0x0, 0x0, 0x0) = false
@@ -30946,6 +31172,7 @@ class VfxMaterialOverrideDefinitionData():
     overrideBlendMode: (U32, 0x0, 0x0, 0x0) = 0
     0x639b28d0: (Link, 0x0, 0x0, IMaterialDef) = "0x0"
     transitionSample: (F32, 0x0, 0x0, 0x0) = 0.0
+    0x860b414e: (Bool, 0x0, 0x0, 0x0) = false
     priority: (I32, 0x0, 0x0, 0x0) = 0
     baseTexture: (File, 0x0, 0x0, 0x0) = "0x0"
     transitionSource: (U32, 0x0, 0x0, 0x0) = 0
@@ -30958,13 +31185,17 @@ class VfxMaterialRenderComponent(VfxRenderComponentBase):
     stencilMode: (U8, 0x0, 0x0, 0x0) = 0
     MaterialContainer: (Pointer, 0x0, 0x0, VfxMaterialContainer) = null
     Color: (Embed, 0x0, 0x0, VfxColorContainer) = {"CensoredColorModulate":[1.0,1.0,1.0,1.0],"ColorOverLife":{"Vector4":{}},"InitialColor":{"Vector4":{}}}
+    0x4a722df4: (U8, 0x0, 0x0, 0x0) = 1
     RenderPhase: (U8, 0x0, 0x0, 0x0) = 4
+    0x79af4ffd: (Bool, 0x0, 0x0, 0x0) = false
     Drivers: (Embed, 0x0, 0x0, VfxDriverContainer) = {"DynamicParticleParameter":{},"materialDrivers":{}}
     UvAnimation: (Embed, 0x0, 0x0, VfxUvAnimationContainer) = {"AnimCurve":{"Float":null},"AnimationDimensions":[1.0,1.0],"InitialFrameOffset":{"Float":null},"NumFramesInAnimation":{"Float":null}}
     DepthPushPull: (F32, 0x0, 0x0, 0x0) = 0.0
     CastShadow: (Flag, 0x0, 0x0, 0x0) = false
     RenderOrder: (I16, 0x0, 0x0, 0x0) = 0
+    LightChannels: (U8, 0x0, 0x0, 0x0) = 1
     blendMode: (U8, 0x0, 0x0, 0x0) = 3
+    0xfc3798e3: (Flag, 0x0, 0x0, 0x0) = false
     pass
 
 class VfxMaxFloatDriver(IVfxFloatDriver):
@@ -31501,6 +31732,7 @@ class VfxTrapezoidEffectorComponentData(VfxEffectorComponentData):
     OriginWidth: (Embed, 0x0, 0x0, VfxFloatDynamicProperty) = {"Float":{}}
     0x911f1910: (Embed, 0x0, 0x0, VfxFloatDynamicProperty) = {"Float":{}}
     0x94647443: (Embed, 0x0, 0x0, VfxFloatDynamicProperty) = {"Float":{}}
+    0xab5f842d: (Embed, 0x0, 0x0, VfxFloatDynamicProperty) = {"Float":null}
     pass
 
 class VfxTrapezoidEffectorComponentRuntime(VfxEffectorComponentRuntime):
@@ -31881,7 +32113,6 @@ class X3DSharedConstantBufferDef():
     type: (U32, 0x0, 0x0, 0x0) = 0
     name: (String, 0x0, 0x0, 0x0) = ""
     ShaderModel: (U8, 0x0, 0x0, 0x0) = 0
-    OpenglConstantBuffer: (Bool, 0x0, 0x0, 0x0) = false
     constants: (List, 0x0, Embed, X3DSharedConstantDef) = []
     PlatformMask: (U32, 0x0, 0x0, 0x0) = 0
     pass
@@ -31902,6 +32133,7 @@ class X3DSharedData():
     textures: (List, 0x0, Embed, X3DSharedTextureDef) = []
     samplers: (List2, 0x0, Link, X3DSharedSamplerDef) = []
     constantBuffers: (List, 0x0, Link, X3DSharedConstantBufferDef) = []
+    0xf2b7ce50: (U32, 0x0, 0x0, 0x0) = 0
     pass
 
 class X3DSharedDataBufferDef():
@@ -31922,7 +32154,7 @@ class X3DSharedSamplerDef():
     register: (I32, 0x0, 0x0, 0x0) = -1
     filterMag: (U8, 0x0, 0x0, 0x0) = 1
     type: (U8, 0x0, 0x0, 0x0) = 0
-    BorderColor: (Color, 0x0, 0x0, 0x0) = [0,0,0,255]
+    BorderColor: (U8, 0x0, 0x0, 0x0) = 1
     mipFilter: (U8, 0x0, 0x0, 0x0) = 2
     CompareOp: (U8, 0x0, 0x0, 0x0) = 1
     addressModeU: (U8, 0x0, 0x0, 0x0) = 1

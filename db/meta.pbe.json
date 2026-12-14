@@ -309,17 +309,17 @@
 "0x690f8fb5": {"name": "PlayerAugmentsViewController", "revisions": [{"from":5229820,"bases":["0x580644e"],"interface":false,"value":false}], "properties": {
  "0x16904044": {"name":"PanelBgAltTop","revisions":[{"from":5229820,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]},
  "0x2063cb13": {"name":"Scene","revisions":[{"from":5229820,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]},
- "0x337117c0": {"revisions":[{"from":7643737,"type":["String","0x0","0x0","0x0"],"default":""}]},
+ "0x337117c0": {"name":"TooltipTextTra","revisions":[{"from":7643737,"type":["String","0x0","0x0","0x0"],"default":""}]},
  "0x3cbb3021": {"revisions":[{"from":7389684,"type":["Pointer","0x0","0x0","0xca6583c6"],"default":null}]},
  "0x3fffb3ed": {"revisions":[{"from":7643737,"to":8469498,"type":["String","0x0","0x0","0x0"],"default":""}]},
  "0x43e53626": {"name":"PanelBg","revisions":[{"from":5229820,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]},
  "0x6d42d1a5": {"revisions":[{"from":7643737,"to":8469498,"type":["String","0x0","0x0","0x0"],"default":""}]},
  "0x73dd5ab3": {"revisions":[{"from":5229820,"type":["Pointer","0x0","0x0","0x4a7922fb"],"default":null}]},
  "0x7ca5fdf5": {"revisions":[{"from":7643737,"to":8469498,"type":["String","0x0","0x0","0x0"],"default":""}]},
- "0x99c1ad21": {"revisions":[{"from":7643737,"to":8469498,"type":["String","0x0","0x0","0x0"],"default":""}]},
+ "0x99c1ad21": {"name":"LevelStringTra","revisions":[{"from":7643737,"to":8469498,"type":["String","0x0","0x0","0x0"],"default":""}]},
  "0xa76f8e16": {"name":"PanelBgAltSide","revisions":[{"from":5229820,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]},
  "0xe095d841": {"name":"ObjectName","revisions":[{"from":5229820,"to":5241760,"type":["String","0x0","0x0","0x0"],"default":""}]},
- "0xe93a4c1f": {"revisions":[{"from":7643737,"to":8469498,"type":["String","0x0","0x0","0x0"],"default":""}]}
+ "0xe93a4c1f": {"name":"LevelStringMaxTra","revisions":[{"from":7643737,"to":8469498,"type":["String","0x0","0x0","0x0"],"default":""}]}
 }},
 "0x6dfab860": {"name": "AugmentData", "revisions": [{"from":5229820,"to":5651230,"bases":[],"interface":false,"value":true},{"from":5681102,"to":7046097,"bases":["0x51b98b7f"],"interface":false,"value":false},{"from":7067412,"to":7067412,"bases":["0x22daa5b8"],"interface":false,"value":false},{"from":7067476,"to":7067476,"bases":["0x51b98b7f"],"interface":false,"value":false},{"from":7079808,"bases":["0x22daa5b8"],"interface":false,"value":false}], "properties": {
  "0x2f3b39e": {"name":"Enabled","revisions":[{"from":5229820,"to":5651230,"type":["Bool","0x0","0x0","0x0"],"default":true}]},
@@ -691,7 +691,7 @@
  "0x1ac248aa": {"revisions":[{"from":7102027,"to":7915903,"type":["Bool","0x0","0x0","0x0"],"default":true}]},
  "0x1c07defa": {"revisions":[{"from":5715678,"to":5899418,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
  "0x1db16466": {"revisions":[{"from":5923585,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
- "0x1f64500a": {"revisions":[{"from":5229820,"to":7245161,"type":["Bool","0x0","0x0","0x0"],"default":true}]},
+ "0x1f64500a": {"name":"UseNavGridWasd","revisions":[{"from":5229820,"to":7245161,"type":["Bool","0x0","0x0","0x0"],"default":true}]},
  "0x1f7a2991": {"revisions":[{"from":7643737,"to":7668562,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
  "0x1fb605bf": {"revisions":[{"from":6841658,"to":7413171,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
  "0x2094dd6e": {"revisions":[{"from":7135912,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
@@ -828,7 +828,7 @@
  "0xa6dc5d6f": {"revisions":[{"from":7345787,"to":7345787,"type":["Bool","0x0","0x0","0x0"],"default":false},{"from":7371049,"to":7569613,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
  "0xa6fd18e9": {"name":"TftCollapsibleStageUi","revisions":[{"from":5229820,"to":5419804,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
  "0xa770b762": {"revisions":[{"from":7170001,"to":7283286,"type":["Bool","0x0","0x0","0x0"],"default":true}]},
- "0xa882cddf": {"revisions":[{"from":7426169,"to":8248524,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
+ "0xa882cddf": {"name":"KeybindingsInputPorting","revisions":[{"from":7426169,"to":8248524,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
  "0xab3d1e78": {"revisions":[{"from":7135912,"type":["Bool","0x0","0x0","0x0"],"default":true}]},
  "0xab545ae5": {"revisions":[{"from":6478644,"to":6564086,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
  "0xab676340": {"name":"TftMobileCameraTp","revisions":[{"from":5229820,"to":5944901,"type":["Bool","0x0","0x0","0x0"],"default":false},{"from":5967495,"to":5967495,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
@@ -937,8 +937,8 @@
  "0x3fffb3ed": {"revisions":[{"from":8474928,"type":["String","0x0","0x0","0x0"],"default":""}]},
  "0x6d42d1a5": {"revisions":[{"from":8474928,"type":["String","0x0","0x0","0x0"],"default":""}]},
  "0x7ca5fdf5": {"revisions":[{"from":8474928,"type":["String","0x0","0x0","0x0"],"default":""}]},
- "0x99c1ad21": {"revisions":[{"from":8474928,"type":["String","0x0","0x0","0x0"],"default":""}]},
- "0xe93a4c1f": {"revisions":[{"from":8474928,"type":["String","0x0","0x0","0x0"],"default":""}]}
+ "0x99c1ad21": {"name":"LevelStringTra","revisions":[{"from":8474928,"type":["String","0x0","0x0","0x0"],"default":""}]},
+ "0xe93a4c1f": {"name":"LevelStringMaxTra","revisions":[{"from":8474928,"type":["String","0x0","0x0","0x0"],"default":""}]}
 }},
 "0xd9f5801b": {"name": "SeqActionLightIntensityScale", "revisions": [{"from":6649480,"to":8469498,"bases":["0xf71f4123"],"interface":false,"value":false},{"from":8474928,"bases":["0xeb31be9b"],"interface":false,"value":false}], "properties": {
  "0xc846e5c": {"revisions":[{"from":8474928,"type":["Bool","0x0","0x0","0x0"],"default":false}]},

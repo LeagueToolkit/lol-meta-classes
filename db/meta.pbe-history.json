@@ -1,7 +1,7 @@
 {
 "formatVersion": 1,
 "hashSource": {"fetchedAt":"2026-10-05T10:07:55Z","bintypes":{"url":"https://raw.communitydragon.org/data/hashes/lol/hashes.bintypes.txt","entries":3825},"binfields":{"url":"https://raw.communitydragon.org/data/hashes/lol/hashes.binfields.txt","entries":10096}},
-"latest": 8474928,
+"latest": 8479848,
 "versions": [
 {"patch":"16.21","build":8255794},
 {"patch":"16.21","build":8260843},
@@ -39,7 +39,8 @@
 {"patch":"17.1","build":8460050},
 {"patch":"17.1","build":8465341},
 {"patch":"17.1","build":8470040},
-{"patch":"17.1","build":8474928}
+{"patch":"17.1","build":8474928},
+{"patch":"17.1","build":8479848}
 ],
 "externalTypeNames": {
 },
@@ -2084,7 +2085,8 @@
  "0x7f0b706e": {"name":"ShowCharacterStateIndicatorOnStartGame","revisions":[{"from":8255794,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
  "0x8bdcfa04": {"name":"ShowCharacterStateIndicatorToEnemies","revisions":[{"from":8255794,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
  "0x9c5124c0": {"name":"AlphaOutWhileUntargetable","revisions":[{"from":8255794,"type":["Bool","0x0","0x0","0x0"],"default":true}]},
- "0xe784dd2f": {"name":"CharacterStateIndicatorMaxCount","revisions":[{"from":8255794,"type":["U32","0x0","0x0","0x0"],"default":0}]}
+ "0xe784dd2f": {"name":"CharacterStateIndicatorMaxCount","revisions":[{"from":8255794,"type":["U32","0x0","0x0","0x0"],"default":0}]},
+ "0xef7df178": {"revisions":[{"from":8479848,"type":["Option","0x0","F32","0x0"],"default":null}]}
 }},
 "0x11b72b56": {"revisions": [{"from":8255794,"bases":["0xfbd56421"],"interface":false,"value":false}], "properties": {
  "0x1d721851": {"name":"augments","revisions":[{"from":8255794,"type":["List2","0x0","Hash","0x0"],"default":[]}]}
@@ -7976,6 +7978,10 @@
 }},
 "0x442e8e3a": {"revisions": [{"from":8255794,"bases":[],"interface":false,"value":true}], "properties": {
 }},
+"0x442ff508": {"revisions": [{"from":8479848,"bases":["0x41bb3fd7"],"interface":false,"value":false}], "properties": {
+ "0x43851f70": {"name":"TargetElement","revisions":[{"from":8479848,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]},
+ "0x834f3ed8": {"name":"SourceVariable","revisions":[{"from":8479848,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]}
+}},
 "0x44544233": {"name": "StoreViewController", "revisions": [{"from":8255794,"bases":["0xed511190"],"interface":false,"value":false}], "properties": {
  "0x9032279": {"name":"OfferGrid","revisions":[{"from":8255794,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]},
  "0x1069f88c": {"name":"CatalogBackground","revisions":[{"from":8255794,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]},
@@ -10557,7 +10563,7 @@
  "0x32417b4b": {"revisions":[{"from":8255794,"type":["Bool","0x0","0x0","0x0"],"default":false}]},
  "0x401eaebe": {"name":"FreeCameraShadowExtentXz","revisions":[{"from":8255794,"type":["F32","0x0","0x0","0x0"],"default":3000.0}]},
  "0x80eddbe9": {"name":"FreeCamShadowNearClipDistance","revisions":[{"from":8255794,"type":["F32","0x0","0x0","0x0"],"default":1500.0}]},
- "0xb643d31a": {"revisions":[{"from":8255794,"type":["F32","0x0","0x0","0x0"],"default":0.0}]},
+ "0xb643d31a": {"revisions":[{"from":8255794,"to":8474928,"type":["F32","0x0","0x0","0x0"],"default":0.0}]},
  "0xd7061dce": {"name":"FreeCamShadowFarClipDistance","revisions":[{"from":8255794,"type":["F32","0x0","0x0","0x0"],"default":8000.0}]},
  "0xdd98d130": {"name":"TopDownCamNearClipDistance","revisions":[{"from":8255794,"type":["F32","0x0","0x0","0x0"],"default":3000.0}]},
  "0xf4737280": {"revisions":[{"from":8255794,"type":["F32","0x0","0x0","0x0"],"default":0.0}]}
@@ -11932,6 +11938,9 @@
  "0x2c9b7f0c": {"name":"Guid","revisions":[{"from":8255794,"type":["String","0x0","0x0","0x0"]}]},
  "0x3749ad96": {"revisions":[{"from":8255794,"type":["Hash","0x0","0x0","0x0"]}]}
 }},
+"0x6d447c07": {"revisions": [{"from":8479848,"bases":["0xf77593b5"],"interface":false,"value":false}], "properties": {
+ "0x26b603f": {"revisions":[{"from":8479848,"type":["U32","0x0","0x0","0x0"],"default":0}]}
+}},
 "0x6d44cc13": {"name": "JunglePath", "revisions": [{"from":8255794,"bases":[],"interface":false,"value":false}], "properties": {
  "0x3f9a5b28": {"name":"RecommendationIcons","revisions":[{"from":8255794,"type":["List","0x0","Embed","0xbd0d6b78"],"default":[]}]}
 }},
@@ -12632,6 +12641,10 @@
  "0x5e18ee95": {"name":"Label2TraKey","revisions":[{"from":8255794,"type":["String","0x0","0x0","0x0"],"default":""}]},
  "0x694aaa0b": {"name":"template","revisions":[{"from":8255794,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]},
  "0xdf6c5fec": {"name":"Label1TraKey","revisions":[{"from":8255794,"type":["String","0x0","0x0","0x0"],"default":""}]}
+}},
+"0x761ec30a": {"revisions": [{"from":8479848,"bases":[],"interface":false,"value":false}], "properties": {
+ "0x19385305": {"revisions":[{"from":8479848,"type":["Hash","0x0","0x0","0x0"],"default":"0x0"}]},
+ "0x1d369c29": {"name":"objectPath","revisions":[{"from":8479848,"type":["List2","0x0","Hash","0x0"],"default":[]}]}
 }},
 "0x7638f87c": {"revisions": [{"from":8255794,"bases":[],"interface":false,"value":true}], "properties": {
  "0x3cca8edc": {"name":"RewardIconFrame","revisions":[{"from":8255794,"type":["Embed","0x0","0x0","0x51db35d3"],"default":{"LockedHoverIcon":"0x0","CompleteDefaultIcon":"0x0","ClaimableHoverIcon":"0x0","CompleteHoverIcon":"0x0","LockedDefaultIcon":"0x0","ClaimableDefaultIcon":"0x0"}}]},
@@ -16706,7 +16719,7 @@
  "0x4678b8f7": {"name":"OverrideOnScreenName","revisions":[{"from":8255794,"type":["String","0x0","0x0","0x0"],"default":""}]},
  "0x4c73c8c6": {"name":"attributeFlags","revisions":[{"from":8255794,"type":["U32","0x0","0x0","0x0"],"default":0}]},
  "0x514b1c48": {"name":"skinParent","revisions":[{"from":8255794,"type":["I32","0x0","0x0","0x0"],"default":-1}]},
- "0x51c83af8": {"name":"healthBarData","revisions":[{"from":8255794,"type":["Embed","0x0","0x0","0x11b71b5e"],"default":{"unitHealthBarStyle":0,"attachToBone":"","hpPerTick":0.0,"ShowCharacterStateIndicatorToAllies":false,"ShowCharacterStateIndicatorOnStartGame":false,"ShowCharacterStateIndicatorToEnemies":false,"showWhileUntargetable":false,"AlphaOutWhileUntargetable":true,"CharacterStateIndicatorMaxCount":0}}]},
+ "0x51c83af8": {"name":"healthBarData","revisions":[{"from":8255794,"to":8474928,"type":["Embed","0x0","0x0","0x11b71b5e"],"default":{"unitHealthBarStyle":0,"attachToBone":"","hpPerTick":0.0,"ShowCharacterStateIndicatorToAllies":false,"ShowCharacterStateIndicatorOnStartGame":false,"ShowCharacterStateIndicatorToEnemies":false,"showWhileUntargetable":false,"AlphaOutWhileUntargetable":true,"CharacterStateIndicatorMaxCount":0}},{"from":8479848,"type":["Embed","0x0","0x0","0x11b71b5e"],"default":{"unitHealthBarStyle":0,"attachToBone":"","hpPerTick":0.0,"ShowCharacterStateIndicatorToAllies":false,"ShowCharacterStateIndicatorOnStartGame":false,"ShowCharacterStateIndicatorToEnemies":false,"showWhileUntargetable":false,"AlphaOutWhileUntargetable":true,"CharacterStateIndicatorMaxCount":0,"0xef7df178":null}}]},
  "0x53ad3c01": {"name":"themeMusic","revisions":[{"from":8255794,"type":["List","0x0","String","0x0"],"default":[]}]},
  "0x55d3758e": {"revisions":[{"from":8255794,"type":["String","0x0","0x0","0x0"],"default":""}]},
  "0x5f094353": {"name":"godrayFXbone","revisions":[{"from":8255794,"type":["String","0x0","0x0","0x0"],"default":"BUFFBONE_GLB_GROUND_LOC"}]},
@@ -17489,6 +17502,7 @@
  "0x2c9b7f0c": {"name":"Guid","revisions":[{"from":8427975,"type":["String","0x0","0x0","0x0"]}]},
  "0x42199a98": {"revisions":[{"from":8460050,"type":["Hash","0x0","0x0","0x0"]}]},
  "0x546ccf74": {"revisions":[{"from":8427975,"to":8435017,"type":["Color","0x0","0x0","0x0"]}]},
+ "0x6d5b4c40": {"revisions":[{"from":8479848,"type":["Bool","0x0","0x0","0x0"]}]},
  "0x8f31623d": {"revisions":[{"from":8427975,"to":8435017,"type":["File","0x0","0x0","0x0"]}]},
  "0x90a034e1": {"revisions":[{"from":8427975,"type":["U32","0x0","0x0","0x0"]}]},
  "0xff8ee351": {"revisions":[{"from":8427975,"type":["String","0x0","0x0","0x0"]}]}
@@ -27432,6 +27446,9 @@
 "0xfd95da2c": {"name": "TftArenaOwnerStreakParametricUpdater", "revisions": [{"from":8255794,"bases":["0xec2d115"],"interface":false,"value":false}], "properties": {
 }},
 "0xfd983fde": {"name": "UiElementHoverIn", "revisions": [{"from":8255794,"bases":["0x10fa8e8f"],"interface":false,"value":false}], "properties": {
+}},
+"0xfd9d20f6": {"revisions": [{"from":8479848,"bases":["0xb041c60a"],"interface":false,"value":false}], "properties": {
+ "0x425ed3ca": {"name":"value","revisions":[{"from":8479848,"type":["Color","0x0","0x0","0x0"],"default":[0,0,0,255]}]}
 }},
 "0xfda22aa1": {"name": "HudCenterFrameGlowData", "revisions": [{"from":8255794,"bases":[],"interface":false,"value":false}], "properties": {
  "0xcdeba821": {"revisions":[{"from":8255794,"type":["F32","0x0","0x0","0x0"],"default":1.0}]},

@@ -1,7 +1,7 @@
 {
 "formatVersion": 1,
 "hashSource": {"fetchedAt":"2026-10-05T10:07:55Z","bintypes":{"url":"https://raw.communitydragon.org/data/hashes/lol/hashes.bintypes.txt","entries":3825},"binfields":{"url":"https://raw.communitydragon.org/data/hashes/lol/hashes.binfields.txt","entries":10096}},
-"latest": 8489333,
+"latest": 8493427,
 "versions": [
 {"patch":"16.21","build":8255794},
 {"patch":"16.21","build":8260843},
@@ -43,7 +43,8 @@
 {"patch":"17.1","build":8479848},
 {"patch":"17.1","build":8483856},
 {"patch":"17.1","build":8488180},
-{"patch":"17.1","build":8489333}
+{"patch":"17.1","build":8489333},
+{"patch":"17.1","build":8493427}
 ],
 "externalTypeNames": {
 },
